@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INKSUM - Premium Content Writing & Custom Website Building. We bridge words and code to create digital experiences that convert.">
+    <title>INKSUM | From Content to Click</title>
+    
+    <!-- Tab Icon (Monogram) -->
+    <link rel="icon" type="image/png" href="Monogram.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+
+    <!-- Ambient background light effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <img src="Monogram.png" alt="INKSUM Monogram" class="nav-logo-icon">
+                <span class="logo-text">INKSUM</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <div class="nav-item has-dropdown">
+                    <a href="#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid">
+                            <div class="mega-column">
+                                <a href="web-development.html" class="mega-column-title">Website Design & Development</a>
+                                <p class="mega-column-desc">Speed-optimized layouts and custom digital code.</p>
+                                <ul class="mega-list">
+                                    <li><a href="web-development.html#business">Business Websites</a></li>
+                                    <li><a href="web-development.html#portfolio">Portfolio Websites</a></li>
+                                    <li><a href="web-development.html#landing">Landing Pages</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-column">
+                                <a href="content-writing.html" class="mega-column-title">Copywriting & Content</a>
+                                <p class="mega-column-desc">High-impact brand copy that sells and engages.</p>
+                                <ul class="mega-list">
+                                    <li><a href="content-writing.html#copy">Website Copy</a></li>
+                                    <li><a href="content-writing.html#about">About Us Pages</a></li>
+                                    <li><a href="content-writing.html#services">Service Pages</a></li>
+                                    <li><a href="content-writing.html#blogs">SEO Blogs</a></li>
+                                    <li><a href="content-writing.html#ads">Ad Scripts</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-column">
+                                <a href="brand-messaging.html" class="mega-column-title">Brand Messaging</a>
+                                <p class="mega-column-desc">Core strategies defining your brand's digital identity.</p>
+                                <ul class="mega-list">
+                                    <li><a href="brand-messaging.html#story">Brand Story</a></li>
+                                    <li><a href="brand-messaging.html#tagline">Tagline</a></li>
+                                    <li><a href="brand-messaging.html#mission">Mission & Vision</a></li>
+                                    <li><a href="brand-messaging.html#strategy">Content Strategy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#portfolio" class="nav-link">Websites</a>
+                <a href="#blogs" class="nav-link">Blogs</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-nav-cta">Let's Talk</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge-container">
+                    <span class="hero-badge">Creative Studio & Web Hub</span>
+                </div>
+                <h1 class="hero-title">From Content<br><span class="gradient-text">to Click.</span></h1>
+                <p class="hero-description">
+                    We craft premium digital narratives and custom website designs for small businesses. Elevate your online presence with writing that engages and code that performs.
+                </p>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal">
+                <div class="hero-image-glow"></div>
+                <img src="Brand_Logo.png" alt="INKSUM Brand Logo" class="hero-showcase-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Who We Are</span>
+                <h2 class="section-title">A Creative Hub Where Words Meet Code</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text-content reveal">
+                    <p class="lead-text">
+                        At INKSUM, we bridge the gap between compelling storytelling and high-converting web technology. We don't just build websites, and we don't just write copy—we engineer full digital experiences.
+                    </p>
+                    <p>
+                        For small businesses, standing out online requires a dual approach: a fast, flawless user experience and content that resonates deeply with your target audience. We combine these two essential domains under one roof, saving you time and delivering a unified digital brand identity.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <div>
+                                <h4>Words That Sell</h4>
+                                <p>Copywriting and content writing optimized for audience engagement and SEO performance.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon-box">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <h4>Code That Delivers</h4>
+                                <p>Custom websites built from scratch to load lightning fast, look stunning, and drive conversions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats-panel reveal">
+                    <div class="stat-card">
+                        <span class="stat-number" data-count="100" data-suffix="%">100%</span>
+                        <span class="stat-label">Tailored Strategy</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">2x</span>
+                        <span class="stat-label">Faster Load Speeds</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">SEO</span>
+                        <span class="stat-label">Built-in Best Practices</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">Premium</span>
+                        <span class="stat-label">Studio Grade Designs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Our Services</span>
+                <h2 class="section-title">Expertise to Grow Your Business</h2>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Content Writing Card -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <h3 class="service-title">Content Writing</h3>
+                    <p class="service-text">
+                        Words are the foundation of trust. We create copy that tells your story, drives organic traffic, and moves users to action.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-gold"></i> SEO Blog & Article Writing</li>
+                        <li><i class="fa-solid fa-check text-gold"></i> High-converting Landing Pages</li>
+                        <li><i class="fa-solid fa-check text-gold"></i> Email Sequences & Newsletters</li>
+                        <li><i class="fa-solid fa-check text-gold"></i> Social Media & Brand Copy</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Get Content Support <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Web Development Card -->
+                <div class="service-card reveal">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Website Building</h3>
+                    <p class="service-text">
+                        A website is your 24/7 digital storefront. We design and build fast, responsive, and aesthetically premium sites tailored for small businesses.
+                    </p>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check text-gold"></i> Fully Custom Designs (No generic themes)</li>
+                        <li><i class="fa-solid fa-check text-gold"></i> Responsive layouts (Mobile + Desktop)</li>
+                        <li><i class="fa-solid fa-check text-gold"></i> Built-in SEO Optimization</li>
+                        <li><i class="fa-solid fa-check text-gold"></i> Clean, lightweight codebase</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Start Building Your Site <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Websites Built Section (Web Portfolio) -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Websites Built</span>
+                <h2 class="section-title">Premium Web Engineering</h2>
+            </div>
+            
+            <div class="portfolio-showcase reveal">
+                <!-- Kalyan Sutra Showcase -->
+                <div class="showcase-card">
+                    <div class="showcase-visual">
+                        <!-- Browser Frame Mockup -->
+                        <div class="browser-frame">
+                            <div class="browser-header">
+                                <div class="browser-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="browser-url">kalyan-sutra-webpage.vercel.app</div>
+                            </div>
+                            <div class="browser-body">
+                                <div class="mockup-content">
+                                    <!-- Embedded dynamic mockup overlay -->
+                                    <div class="mockup-overlay">
+                                        <i class="fa-solid fa-link"></i>
+                                        <span>Visit Live Site</span>
+                                    </div>
+                                    <!-- A stylized abstract design of Kalyan Sutra page to look ultra-premium -->
+                                    <div class="ks-preview">
+                                        <div class="ks-logo">KALYAN SUTRA</div>
+                                        <div class="ks-hero-line">Spiritual Wellness & Mindfulness</div>
+                                        <div class="ks-shapes">
+                                            <div class="shape circular"></div>
+                                            <div class="shape line"></div>
+                                            <div class="shape line short"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="showcase-info">
+                        <div class="project-tags">
+                            <span class="tag">Web Development</span>
+                            <span class="tag">Responsive Design</span>
+                            <span class="tag">Wellness Industry</span>
+                        </div>
+                        <h3 class="project-title">Kalyan Sutra</h3>
+                        <p class="project-description">
+                            A highly spiritual, tranquil, and responsive web platform built for Kalyan Sutra. Developed to present their wellness offerings with rich aesthetics, seamless navigation, and fast page speeds that load flawlessly on both mobile and desktop.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://kalyan-sutra-webpage.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary-icon">
+                                View Live Project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blogs Section (Written for Clients) -->
+    <section class="blogs-section" id="blogs">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Written for Clients</span>
+                <h2 class="section-title">High-Converting Content Portfolio</h2>
+            </div>
+            
+            <div class="blogs-grid">
+                <!-- Blog Post 1 -->
+                <div class="blog-card reveal">
+                    <div class="blog-meta">
+                        <span class="blog-tag">Bridal Heritage & SEO Copy</span>
+                        <span class="blog-client">Client: Kalyan Sutra</span>
+                    </div>
+                    <h3 class="blog-title">The Sacred Kanjeevaram: Deciphering the Weaves & Colors of South Indian Brides</h3>
+                    <p class="blog-excerpt">
+                        Every South Indian wedding has its defining moments. The exchange of garlands, the chanting of sacred verses, and the bride's Kanjeevaram saree. Explore the heritage and symbolism of traditional weaves.
+                    </p>
+                    <a href="client-blog-kanjeevaram.html" class="blog-read-more">Read Full Case Study & Article <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                               <!-- Blog Post 2 -->
+                <div class="blog-card reveal">
+                    <div class="blog-meta">
+                        <span class="blog-tag">SEO & Marketing</span>
+                        <span class="blog-client">Client: Clinilaunch</span>
+                    </div>
+                    <h3 class="blog-title">5 Key SEO Tactics That Boost Local Healthcare Platform Traffic</h3>
+                    <p class="blog-excerpt">
+                        Medical platforms require trust and precision. Discover how targeted local keyword mapping and informative resources grew patient engagement by 40%.
+                    </p>
+                    <button class="blog-read-more btn-snippet-toggle">Read Sample Snippet <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="blog-snippet-drawer">
+                        <p>In today's competitive healthcare landscape, patients don't just search for treatments—they search for trusted providers nearby. A well-planned local SEO strategy helps healthcare platforms appear when potential patients need them most. By optimizing location-specific keywords, creating informative medical content, improving Google Business Profiles, and ensuring mobile-friendly user experiences, healthcare brands can significantly increase their online visibility. In one campaign, a combination of targeted local keyword mapping and patient-focused educational resources led to a 40% increase in organic traffic and higher patient engagement within six months, demonstrating how strategic content can drive measurable growth.</p>
+                    </div>
+                </div>
+                
+                <!-- Blog Post 3 -->
+                <div class="blog-card reveal">
+                    <div class="blog-meta">
+                        <span class="blog-tag">Web Standards</span>
+                        <span class="blog-client">Client: INKSUM Hub</span>
+                    </div>
+                    <h3 class="blog-title">Why First Input Delay & Clean Code Make or Break Small Businesses</h3>
+                    <p class="blog-excerpt">
+                        A beautiful website is useless if clients click away before it loads. Understand the direct correlation between page speed optimizations and client retention rates.
+                    </p>
+                    <button class="blog-read-more btn-snippet-toggle">Read Sample Snippet <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="blog-snippet-drawer">
+                        <p>Web users have zero patience. Studies show that a 1-second delay in page load time can reduce conversions by up to 7%. First Input Delay (FID) measures the time from when a user first interacts with your site to the time when the browser is actually able to respond. When code is cluttered with bloated scripts, the main thread stays blocked, freezing the UI. By writing semantic, lightweight HTML, optimizing stylesheet delivery, and utilizing clean vanilla JavaScript, we ensure that small business websites react instantly, capturing hot leads before they bounce to competitors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients & Testimonials Section -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Social Proof</span>
+                <h2 class="section-title">Clients We've Worked For</h2>
+            </div>
+
+            <!-- Client Logos List -->
+            <div class="client-logos-row reveal">
+                <div class="client-logo-box">
+                    <span class="client-name-text">Kalyan Sutra</span>
+                </div>
+                <div class="client-logo-box">
+                    <span class="client-name-text">Clinilaunch</span>
+                </div>
+                <div class="client-logo-box placeholder">
+                    <span class="client-name-text"><i class="fa-solid fa-plus"></i> Your Brand Next</span>
+                </div>
+            </div>
+            
+            <!-- Testimonial Slider -->
+            <div class="testimonial-slider-container reveal">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">
+                                "INKSUM transformed our web presence. The copywriting was sharp and captured our exact tone, and the development was seamless. The website is extremely fast and beautifully responsive on both phones and desktops!"
+                            </p>
+                            <div class="testimonial-author">
+                                <h5 class="author-name">Founder, Kalyan Sutra</h5>
+                                <span class="author-title">Wellness & Spiritual Platform</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p class="testimonial-text">
+                                "Professional, creative, and extremely reliable. They understood our small business requirements perfectly and wrote engaging SEO content that drove a steady increase in organic sign-ups."
+                            </p>
+                            <div class="testimonial-author">
+                                <h5 class="author-name">Operations Director, Clinilaunch</h5>
+                                <span class="author-title">Healthcare & Education Network</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Navigation -->
+                <div class="testimonial-nav">
+                    <button class="nav-btn prev-btn" id="prevSlide" aria-label="Previous Testimonial">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-indicators" id="sliderIndicators">
+                        <span class="indicator active" data-index="0"></span>
+                        <span class="indicator" data-index="1"></span>
+                    </div>
+                    <button class="nav-btn next-btn" id="nextSlide" aria-label="Next Testimonial">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container contact-container">
+            <div class="contact-info reveal">
+                <span class="section-subtitle">Let's Connect</span>
+                <h2 class="section-title">Ready to Elevate Your Digital Footprint?</h2>
+                <p class="contact-description">
+                    Whether you need regular high-impact blog posts, clean copywriting, or a custom-built website that converts visitors into customers, we have you covered. Let's discuss your goals.
+                </p>
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span>Email Us</span>
+                            <p>hello@inksum.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <span>Location</span>
+                            <p>Remote / Global Studio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper reveal">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service" class="form-label">What Service Do You Need?</label>
+                        <select id="service" class="form-input" required>
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="content">Content & Copywriting</option>
+                            <option value="web">Website Building</option>
+                            <option value="both">Both (Content + Website)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Project Details</label>
+                        <textarea id="message" class="form-input form-textarea" placeholder="Tell us about your brand and what you'd like to achieve..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        Send Message <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div class="form-success-msg" id="successMsg">
+                        <i class="fa-solid fa-circle-check"></i> Thank you! We'll get back to you within 24 hours.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
+                    <span>INKSUM</span>
+                </a>
+                <p class="footer-tagline">From content to click.</p>
+            </div>
+            
+            <div class="footer-links">
+                <div class="footer-link-group">
+                    <h4>Navigate</h4>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#portfolio">Websites</a>
+                </div>
+                <div class="footer-link-group">
+                    <h4>Portfolio</h4>
+                    <a href="#blogs">Blogs</a>
+                    <a href="#testimonials">Clients</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 INKSUM. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Premium Blog Snippet Modal (Action Box) -->
+    <div class="blog-modal-overlay" id="blogModal">
+        <div class="blog-modal-card">
+            <button class="blog-modal-close" id="closeModal" aria-label="Close Modal">&times;</button>
+            <div class="blog-modal-meta">
+                <span class="blog-modal-tag" id="modalTag">SEO & Marketing</span>
+                <span class="blog-modal-client" id="modalClient">Client: Clinilaunch</span>
+            </div>
+            <h3 class="blog-modal-title" id="modalTitle">5 Key SEO Tactics That Boost Local Healthcare Platform Traffic</h3>
+            <div class="blog-modal-body" id="modalBody">
+                <!-- Content will be injected dynamically -->
+            </div>
+            <div class="blog-modal-footer">
+                <a href="#contact" class="btn btn-primary" id="modalCtaBtn">Discuss Content Strategy</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+</body>
+</html>
