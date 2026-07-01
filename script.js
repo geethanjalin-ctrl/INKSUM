@@ -451,10 +451,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 };
 
                 // Send Primary Email
-                emailjs.send("service_59v8rfg", "template_mqtvd3i", templateParams)
+                emailjs.send("service_r59d89v", "template_mqtvd3i", templateParams)
                     .then(() => {
                         // Success! Trigger Auto Reply in background
-                        emailjs.send("service_59v8rfg", "template_p4pl5mm", templateParams)
+                        emailjs.send("service_r59d89v", "template_p4pl5mm", templateParams)
                             .catch(err => console.error("Auto Reply failed to send:", err));
 
                         // Reset form and state
