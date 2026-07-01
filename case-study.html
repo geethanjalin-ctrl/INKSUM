@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore INKSUM Case Studies. Fusing custom web engineering, luxury UI/UX design, and strategic copywriting.">
+    <title>Case Study | INKSUM Creative Studio</title>
+    
+    <!-- Tab Icon (Monogram) -->
+    <link rel="icon" type="image/png" href="Monogram.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Case Study Master Layout Styles -->
+    <style>
+        .cs-master-hero {
+            padding: 120px 0 60px 0;
+            background: linear-gradient(180deg, rgba(8, 10, 15, 0.4) 0%, rgba(6, 7, 10, 1) 100%);
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .cs-header-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: flex-start;
+        }
+        
+        .cs-header-left {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        
+        .cs-project-title {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.1;
+            margin: 10px 0;
+        }
+        
+        .cs-metadata-box {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px 30px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-light);
+            margin-top: 12px;
+        }
+        
+        .metadata-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #9ca3af; /* muted grey */
+            display: block;
+            margin-bottom: 6px;
+        }
+        
+        .metadata-val {
+            font-size: 14px;
+            color: var(--text-primary);
+            font-weight: 500;
+            line-height: 1.6;
+        }
+        
+        .cs-header-right {
+            padding-left: 20px;
+        }
+        
+        .cs-summary-title {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        
+        .cs-summary-text {
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text-secondary);
+        }
+        
+        /* Overlapping Mockup Presentation */
+        .showcase-wrapper-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--border-light);
+            background: rgba(255,255,255,0.01);
+        }
+        
+        .mockups-display-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .mockup-desktop {
+            position: absolute;
+            width: 75%;
+            left: 5%;
+            top: 20px;
+            z-index: 1;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            overflow: hidden;
+            background: #06070a;
+            height: 380px;
+        }
+        
+        @keyframes floatMobile {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .mockup-mobile {
+            position: absolute;
+            width: 25%;
+            right: 8%;
+            bottom: 10px;
+            z-index: 2;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.8);
+            border-radius: 32px;
+            border: 6px solid #27272a;
+            background: #090a0f;
+            overflow: hidden;
+            height: 380px;
+            box-sizing: border-box;
+            animation: floatMobile 6s ease-in-out infinite;
+        }
+        
+        .mockup-mobile-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 110px;
+            height: 16px;
+            background: #27272a;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            z-index: 10;
+        }
+        
+        /* Realistic mock content engines */
+        .mock-page-ks {
+            background: linear-gradient(180deg, #0e1017 0%, #06070a 100%);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .mock-page-cl {
+            background: linear-gradient(180deg, #09131d 0%, #03080e 100%);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .mock-page-wil {
+            background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .mock-page-km {
+            background: linear-gradient(180deg, #1c0d12 0%, #080305 100%);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .mock-logo {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        
+        .mock-tagline {
+            font-size: 11px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+        }
+        
+        .mock-shapes {
+            width: 60%;
+            height: 2px;
+            background: var(--accent-gold);
+            opacity: 0.3;
+        }
+        
+        /* Highlights */
+        .highlights-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px 30px;
+            margin: 40px auto 0 auto;
+            max-width: 800px;
+            padding: 20px;
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+            background: rgba(223, 186, 107, 0.01);
+            border-radius: 8px;
+        }
+        
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .highlight-item i {
+            color: var(--accent-gold);
+        }
+        
+        /* Challenge vs Solution Section */
+        .cs-narrative-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .cs-narrative-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+        
+        .narrative-title {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            margin-bottom: 12px;
+            display: inline-block;
+        }
+        
+        .narrative-heading {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+        
+        .narrative-text {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+        
+        /* Content Showcase Section */
+        .content-showcase-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .content-tab-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 20px;
+        }
+        
+        .cs-tab-btn {
+            background: rgba(255,255,255,0.02);
+            border: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            padding: 10px 18px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .cs-tab-btn:hover {
+            color: var(--text-primary);
+            border-color: rgba(223, 186, 107, 0.4);
+        }
+        
+        .cs-tab-btn.active {
+            background: var(--accent-gold-light);
+            color: var(--accent-gold);
+            border-color: var(--border-gold);
+            box-shadow: 0 0 15px rgba(223, 186, 107, 0.15);
+        }
+        
+        .cs-showcase-pane {
+            display: none;
+            animation: paneFadeIn 0.5s ease forwards;
+        }
+        
+        .cs-showcase-pane.active {
+            display: block;
+        }
+        
+        @keyframes paneFadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Editorial layouts for showcases */
+        .editorial-blog-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            padding: 50px;
+            border-radius: 16px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .editorial-blog-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+        
+        .editorial-blog-body {
+            font-size: 15px;
+            line-height: 1.75;
+            color: var(--text-secondary);
+        }
+        
+        .editorial-blog-body p {
+            margin-bottom: 20px;
+        }
+        
+        .dropcap-gold {
+            float: left;
+            font-size: 54px;
+            line-height: 40px;
+            font-weight: 800;
+            margin-right: 10px;
+            margin-top: 4px;
+            color: var(--accent-gold);
+            font-family: var(--font-heading);
+        }
+        
+        /* Instagram Carousel UI */
+        .insta-viewer-card {
+            background: linear-gradient(135deg, #0e1017 0%, #06070a 100%);
+            border: 1px solid var(--border-light);
+            max-width: 480px;
+            margin: 0 auto;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+        
+        .insta-header {
+            display: flex;
+            align-items: center;
+            padding: 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            gap: 12px;
+        }
+        
+        .insta-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--accent-gold-light);
+            border: 1px solid var(--border-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-gold);
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .insta-username {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        
+        .insta-slides-container {
+            position: relative;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .insta-slide {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+        
+        .insta-slide.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .insta-slide h3 {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            color: var(--accent-gold);
+            margin-bottom: 14px;
+        }
+        
+        .insta-slide p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+        
+        .insta-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .insta-btn {
+            background: none;
+            border: none;
+            color: var(--accent-gold);
+            cursor: pointer;
+            font-size: 15px;
+            padding: 5px 10px;
+        }
+        
+        .insta-dots {
+            display: flex;
+            gap: 6px;
+        }
+        
+        .insta-dot {
+            width: 6px;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            transition: all 0.3s ease;
+        }
+        
+        .insta-dot.active {
+            background: var(--accent-gold);
+        }
+        
+        /* Email Format */
+        .email-mockup-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            max-width: 600px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        
+        .email-header-pane {
+            background: rgba(255,255,255,0.02);
+            padding: 16px 20px;
+            border-bottom: 1px solid var(--border-light);
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        
+        .email-body-pane {
+            padding: 35px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #d1d5db;
+        }
+        
+        .email-body-pane p {
+            margin-bottom: 16px;
+        }
+        
+        /* Script formatting */
+        .script-box {
+            background: rgba(0,0,0,0.3);
+            border: 1px solid var(--border-light);
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 650px;
+            margin: 0 auto;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            color: #e4e4e7;
+            line-height: 1.6;
+            box-shadow: inset 0 2px 8px rgba(0,0,0,0.8);
+        }
+        
+        .script-dialogue-block {
+            margin-bottom: 24px;
+        }
+        
+        .script-speaker {
+            display: block;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+        
+        .script-parenthetical {
+            display: block;
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 2px;
+        }
+        
+        .script-speech {
+            display: block;
+            max-width: 70%;
+            margin: 0 auto;
+        }
+        
+        /* LinkedIn preview formatting */
+        .linkedin-viewer-card {
+            background: #11131a;
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            max-width: 550px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+        
+        .li-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        
+        .li-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--bg-surface-elevated);
+            border: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: var(--accent-gold);
+        }
+        
+        .li-meta h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 2px;
+        }
+        
+        .li-meta p {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        
+        .li-post-text {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            white-space: pre-line;
+        }
+        
+        /* Outcomes Section */
+        .cs-outcomes-section {
+            padding: 90px 0;
+        }
+        
+        .outcome-stat-row {
+            display: flex;
+            justify-content: center;
+            gap: 40px 60px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+        
+        .stat-item-box {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--accent-gold);
+            display: block;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+        }
+        
+        @media (max-width: 991px) {
+            .cs-header-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .cs-header-right {
+                padding-left: 0;
+            }
+            .cs-narrative-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mockups-display-container {
+                height: auto;
+                flex-direction: column;
+                gap: 30px;
+                padding: 20px 0;
+            }
+            .mockup-desktop {
+                position: static;
+                width: 100%;
+                height: 280px;
+            }
+            .mockup-mobile {
+                position: static;
+                width: 60%;
+                max-width: 250px;
+                height: 380px;
+                animation: none;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .cs-project-title {
+                font-size: 36px;
+            }
+            .cs-metadata-box {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .mockup-desktop {
+                height: 200px;
+            }
+            .mockup-mobile {
+                width: 85%;
+                height: 340px;
+            }
+            .editorial-blog-box {
+                padding: 24px;
+            }
+            .email-body-pane {
+                padding: 20px;
+            }
+            .script-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+    <!-- Ambient background light effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="Monogram.png" alt="INKSUM Monogram" class="nav-logo-icon">
+                <span class="logo-text">INKSUM</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#hero" class="nav-link">Home</a>
+                <div class="nav-item has-dropdown">
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid">
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="insights.html" class="nav-link">Insights</a>
+                <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-nav-cta">Let's Talk</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Master Case Study Hero -->
+    <section class="cs-master-hero">
+        <div class="container">
+            <div class="badge-container">
+                <span class="hero-badge" id="badgeLabel">Client Success Case Study</span>
+            </div>
+            
+            <div class="cs-header-grid" style="margin-top: 20px;">
+                <!-- Left Column -->
+                <div class="cs-header-left">
+                    <h1 class="cs-project-title gradient-text" id="projectName">Project Name</h1>
+                    <div id="projectTagline" style="font-family: var(--font-heading); font-size: 13px; color: var(--accent-gold); letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; margin-bottom: 5px;"></div>
+                    
+                    <div class="cs-metadata-box">
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Industry</span>
+                            <div class="metadata-val" id="metaIndustry">Wellness & Matrimony</div>
+                        </div>
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Platform</span>
+                            <div class="metadata-val" id="metaPlatform">Custom HTML5 / CSS3 / Vanilla JS</div>
+                        </div>
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Timeline</span>
+                            <div class="metadata-val" id="metaTimeline">4 Weeks</div>
+                        </div>
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Year</span>
+                            <div class="metadata-val" id="metaYear">2026</div>
+                        </div>
+                        <div class="cs-meta-item" style="grid-column: span 2;">
+                            <span class="metadata-label">Services Delivered</span>
+                            <div class="metadata-val" id="metaServices" style="color: var(--accent-gold);">Website Design • Development • Copywriting</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column -->
+                <div class="cs-header-right">
+                    <h3 class="cs-summary-title">Project Summary</h3>
+                    <p class="cs-summary-text" id="projectSummary">
+                        A concise editorial description explaining the project, business objective and overall solution. Loading client project details...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Showcase Section -->
+    <section class="showcase-wrapper-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 30px auto;">
+                <span class="section-subtitle">Interface Preview</span>
+                <h2 class="section-title" style="font-size: 30px;">Website Showcase</h2>
+            </div>
+            
+            <div class="mockups-display-container reveal">
+                <!-- Desktop Frame -->
+                <div class="mockup-desktop">
+                    <div class="browser-header">
+                        <div class="browser-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="browser-url" id="browserUrl">project-url.com</div>
+                    </div>
+                    <div class="browser-body" style="height: 100%;" id="desktopMockupContent">
+                        <!-- Content dynamically loaded -->
+                    </div>
+                </div>
+                <!-- Mobile Frame -->
+                <div class="mockup-mobile">
+                    <div class="mockup-mobile-notch"></div>
+                    <div class="browser-body" style="height: 100%; overflow-y: hidden;" id="mobileMockupContent">
+                        <!-- Content dynamically loaded -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Live Page Button Container -->
+            <div id="liveButtonWrapper" style="display: flex; justify-content: center; margin-top: 30px; margin-bottom: 10px;"></div>
+            
+            <!-- Project Highlights checklist -->
+            <div class="highlights-container reveal" id="highlightsList">
+                <!-- Checklist dynamic target -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Narrative Section: Challenge & Solution -->
+    <section class="cs-narrative-section">
+        <div class="container">
+            <div class="cs-narrative-grid">
+                <div class="reveal">
+                    <span class="narrative-title">Business Challenge</span>
+                    <h2 class="narrative-heading" id="challengeHeading">The Strategic Bottleneck</h2>
+                    <p class="narrative-text" id="challengeText">Client challenge description goes here...</p>
+                </div>
+                <div class="reveal">
+                    <span class="narrative-title">Creative Solution</span>
+                    <h2 class="narrative-heading" id="solutionHeading">Bespoke Design & Code Engine</h2>
+                    <p class="narrative-text" id="solutionText">Client solution description goes here...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Showcase Section -->
+    <section class="content-showcase-section" id="contentShowcaseSection" style="display: none;">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 35px auto;">
+                <span class="section-subtitle">Written Copy & Storytelling</span>
+                <h2 class="section-title" style="font-size: 30px;">Content Showcase</h2>
+                <p style="color: var(--text-muted); font-size: 14px; margin-top: 10px;">Review the editorial brand copy, scripts, and campaign sequences written for the client.</p>
+            </div>
+            
+            <!-- Dynamic Navigation Tabs -->
+            <div class="content-tab-nav reveal" id="contentShowcaseTabs">
+                <!-- Tabs will load dynamically -->
+            </div>
+            
+            <!-- Showcase panes wrapper -->
+            <div class="reveal" id="contentShowcasePanes">
+                <!-- Panes will load dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Outcome Section -->
+    <section class="cs-narrative-section" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="reveal" style="text-align: center; max-width: 700px; margin: 0 auto;">
+                <span class="narrative-title">Project Outcome</span>
+                <h2 class="narrative-heading" style="font-size: 32px;" id="outcomeHeading">Key Performance Metrics</h2>
+                <p class="narrative-text" style="font-size: 17px;" id="outcomeText">
+                    Summary metrics detailing visibility improvements and user experience speed factors.
+                </p>
+                
+                <div class="outcome-stat-row" id="outcomeStats">
+                    <!-- Statistics will load dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Case Study Section -->
+    <section class="cs-narrative-section">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+                <div>
+                    <span class="narrative-title" style="margin-bottom: 6px;">Next Case Study</span>
+                    <h3 style="font-family: var(--font-heading); font-size: 24px; color: var(--text-primary);" id="nextProjectName">Next Project</h3>
+                </div>
+                <a href="#" id="nextProjectLink" class="btn btn-secondary-icon">
+                    Read Case Study <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Let's Build Yours CTA -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container">
+            <div class="contact-container reveal">
+                <div class="contact-info">
+                    <span class="section-subtitle">Let's Build Yours</span>
+                    <h2 class="section-title">Transform Your Idea Into a Digital Experience.</h2>
+                    <p class="contact-desc">
+                        Whether you are a growing entrepreneur, a boutique service agency, or a local directory, let us design, write, and engineer a high-performing digital asset for you.
+                    </p>
+                    <div class="contact-direct">
+                        <a href="mailto:hello@inksum.com" class="direct-link"><i class="fa-regular fa-envelope"></i> hello@inksum.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="What are your goals? Let's discuss strategy, design, or copywriting..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success-msg" id="successMsg">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! We will get back to you shortly.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container footer-flex-layout">
+            <div class="footer-brand">
+                <a href="index.html#hero" class="footer-logo">
+                    <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 INKSUM. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Script files -->
+    <script src="script.js"></script>
+    
+    <!-- Dynamic Case Study Rendering Engine -->
+    <script>
+        // The master configuration containing all case studies data
+        const caseStudiesData = {
+            "kalyan-sutra": {
+                name: "Kalyan Sutra",
+                tagline: "Heritage Storytelling & Vedic Unions",
+                liveUrl: "https://kalyan-sutra-webpage.vercel.app/",
+                industry: "Spiritual Wellness & Matrimony",
+                platform: "Responsive Business Website",
+                timeline: "2 Weeks",
+                year: "2026",
+                services: [
+                    "Website Design",
+                    "Website Development",
+                    "Website Copywriting",
+                    "Brand Messaging"
+                ],
+                summary: "A custom spiritual wellness platform and bridal storytelling journal built to merge South Indian traditions with high-speed performance, clean responsive grids, and search engine optimization.",
+                browserUrl: "kalyan-sutra-webpage.vercel.app",
+                nextKey: "clinilaunch",
+                mockClass: "mock-page-ks",
+                mockLogoName: "KALYAN SUTRA",
+                mockHeroText: "Spiritual Wellness & Bridal Custom Guides",
+                highlights: [
+                    "Responsive Design",
+                    "Premium UI/UX",
+                    "Strategic Content",
+                    "Optimized Performance",
+                    "SEO-Friendly Structure",
+                    "Mobile Experience"
+                ],
+                challengeHeading: "Vague Identity & Clinical Matchmaking",
+                challengeText: "Kalyan Sutra required an identity that stood apart from standard database matrimony apps. Matchmaking is deeply cultural and personal, but competitors relied on cold transactional parameters, failing to capture trust. They required cultural blog copy, verified listings layouts, and SEO content mapping to drive organic search clicks.",
+                solutionHeading: "High-Fidelity Code & Heritage Narratives",
+                solutionText: "We engineered a clean custom architecture utilizing serif editorial fonts and gold gradients that display with premium contrast. To solve search engine ranks, we wrote educational resource articles (e.g. Kanjeevaram sarees) containing high-intent keywords, helping them secure page-1 presence organically.",
+                outcomes: [
+                    { number: "+55%", label: "Organic Readership" },
+                    { number: "< 1.2s", label: "Page Loading Speed" },
+                    { number: "98/100", label: "PageSpeed Index" }
+                ],
+                contentShowcase: [
+                    {
+                        tabName: "SEO Blog Article",
+                        type: "blog",
+                        title: "The Sacred Kanjeevaram: Weaves & Colors of South Indian Brides",
+                        body: "<p><span class='dropcap-gold'>E</span>very South Indian wedding has its defining moments. The exchange of garlands, the chanting of sacred verses, and the bride's Kanjeevaram saree. More than wedding attire, it represents a sacred heirloom passed down in gold zari threads. For centuries, South Indian brides have chosen Kanchipuram silks to wear for their spiritual ceremonies, carrying ancestral blessings into their marriage vows.</p><p>Unlike ordinary silks, a genuine Kanjeevaram is woven using mulberry silks interlocked meticulously, giving it unique structural longevity, mirroring the vows of marriage.</p>"
+                    },
+                    {
+                        tabName: "Instagram Carousel",
+                        type: "instagram",
+                        slides: [
+                            { title: "The Sacred Kanjeevaram", text: "More than wedding attire. A sacred canvas where heritage meets marital blessings. Woven in gold, worn for a lifetime." },
+                            { title: "Woven in Temple Gold", text: "Temple gold threads symbolize abundance, purity, and spiritual union. Kalyan Sutra bridal guides explore custom custom weaves." },
+                            { title: "The Peacock Motif", text: "Peacock designs in wedding silks symbolize grace, beauty, and new beginnings. Every stitch carries a silent blessing." }
+                        ]
+                    },
+                    {
+                        tabName: "Email Campaign",
+                        type: "email",
+                        from: "Kalyan Sutra Editorial <info@kalyansutra.com>",
+                        subject: "The heritage of your bridal Kanjeevaram",
+                        body: "<p>Dear Bride-to-Be,</p><p>As you prepare to step onto the mandap, every detail of your bridal attire carries significance. But perhaps nothing is as rich with emotion and heritage as your bridal Kanjeevaram.</p><p>Woven in the ancient temple town of Kanchipuram, each saree takes weeks of meticulous artisan labor. It is built to endure, just like the vows you are about to exchange.</p><p>Warmly,<br>The Kalyan Sutra Team</p>"
+                    },
+                    {
+                        tabName: "Brand Story",
+                        type: "brand",
+                        narrative: "In a world of swipe-right culture, Kalyan Sutra is a sanctuary of sacred, spiritual unions. We don't just match profiles; we align values, horoscopes, and hearts. Our platform stands as a bridge between age-old Vedic traditions and modern digital convenience."
+                    }
+                ]
+            },
+            "clinilaunch": {
+                name: "Clinilaunch",
+                tagline: "Verified Local Healthcare Search Platforms",
+                industry: "Healthcare Platform",
+                platform: "Responsive Business Website",
+                timeline: "6 Weeks",
+                year: "2026",
+                services: [
+                    "Local SEO Strategy",
+                    "Medical Copywriting",
+                    "Patient Resources"
+                ],
+                summary: "A medical directory and healthcare resource platform designed to connect patients with verified doctors while establishing immediate credibility through localized SEO structures.",
+                browserUrl: "clinilaunch.com",
+                nextKey: "kalyan-sutra",
+                mockClass: "mock-page-cl",
+                mockLogoName: "CLINILAUNCH",
+                mockHeroText: "Local Patient Directory & Doctor Reviews",
+                highlights: [
+                    "Responsive Design",
+                    "Premium UI/UX",
+                    "Strategic Content",
+                    "SEO-Friendly Structure",
+                    "Mobile Experience"
+                ],
+                challengeHeading: "Lack of Geo-Specific Authority",
+                challengeText: "Clinilaunch struggled to capture search clicks for regional keywords. Patient searches are highly localized (e.g. 'certified physician near me'), but broad databases lack local geocoding parameter structures and local directory content, making search indexing inefficient.",
+                solutionHeading: "Localized Directories & Trust Copywriting",
+                solutionText: "We structured their landing pages around localized geocodes and wrote patient guides that explain medical directory credentials clearly, boosting patient trust and decreasing bounce rates.",
+                outcomes: [
+                    { number: "+40%", label: "Local Bookings" },
+                    { number: "Top 3", label: "Local SEO Ranks" },
+                    { number: "+65%", label: "Organic Search Clicks" }
+                ],
+                contentShowcase: [
+                    {
+                        tabName: "SEO Tactics Article",
+                        type: "blog",
+                        title: "5 Key SEO Tactics That Boost Local Healthcare Platform Traffic",
+                        body: "<p><span class='dropcap-gold'>M</span>edical platforms require trust and precision. Unlike retail search intent, healthcare queries require high authority compliance, clear navigation structures, and location-aware listing indexes.</p><p>By mapping local keyword queries, adding structured listing cards, and optimizing doctor verification indicators, directories can significantly stand out from general nationwide medical directories.</p>"
+                    },
+                    {
+                        tabName: "Patient Onboarding Email",
+                        type: "email",
+                        from: "Clinilaunch Support <hello@clinilaunch.com>",
+                        subject: "Your patient onboarding is complete",
+                        body: "<p>Hello Patient,</p><p>Thank you for verifying your profile. We've matched your location parameters to the directory indexes in your neighborhood.</p><p>You can now filter directory listings by rating, book slots, and verify your medical insurance parameters directly inside the portal.</p><p>Warmly,<br>The Clinilaunch Support Team</p>"
+                    }
+                ]
+            }
+        };
+        
+        // Dynamic Controller Logic
+        function getQueryParam(param) {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get(param);
+        }
+        
+        // Load Selected Project Data
+        let projectKey = getQueryParam("project") || "kalyan-sutra";
+        
+        // Fallback for safety
+        if (!caseStudiesData[projectKey]) {
+            projectKey = "kalyan-sutra";
+        }
+        
+        const project = caseStudiesData[projectKey];
+        
+        // Inject Header Details
+        document.getElementById("projectName").innerText = project.name;
+        document.getElementById("projectTagline").innerText = project.tagline;
+        document.getElementById("metaIndustry").innerText = project.industry;
+        document.getElementById("metaPlatform").innerText = project.platform;
+        document.getElementById("metaTimeline").innerText = project.timeline;
+        document.getElementById("metaYear").innerText = project.year;
+        let servicesHtml = "";
+        project.services.forEach(srv => {
+            servicesHtml += `• ${srv}<br>`;
+        });
+        document.getElementById("metaServices").innerHTML = servicesHtml;
+        document.getElementById("projectSummary").innerText = project.summary;
+        document.getElementById("browserUrl").innerText = project.browserUrl;
+        
+        // Inject Narrative details
+        document.getElementById("challengeHeading").innerText = project.challengeHeading;
+        document.getElementById("challengeText").innerText = project.challengeText;
+        document.getElementById("solutionHeading").innerText = project.solutionHeading;
+        document.getElementById("solutionText").innerText = project.solutionText;
+        // Inject Mockup Previews dynamically
+        let desktopMockHtml = "";
+        let mobileMockHtml = "";
+        
+        if (projectKey === "kalyan-sutra") {
+            desktopMockHtml = `
+                <div style="background: #06070a; width: 100%; height: 100%; padding: 25px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: center; border: 1px solid rgba(212, 175, 55, 0.1); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);"></div>
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 175, 55, 0.08); padding-bottom: 12px; margin-bottom: 20px;">
+                        <div style="font-family: var(--font-heading); font-size: 13px; font-weight: 700; color: var(--accent-gold); letter-spacing: 1px;">KALYAN SUTRA</div>
+                        <div style="font-size: 8px; color: var(--text-muted); display: flex; gap: 15px; text-transform: uppercase; letter-spacing: 0.5px;">
+                            <span>Heritage</span>
+                            <span>Vedic Union</span>
+                            <span>Wisdom</span>
+                        </div>
+                    </div>
+                    <div style="margin: auto 0; display: flex; flex-direction: column; align-items: center;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; border: 1px dashed var(--accent-gold); display: flex; align-items: center; justify-content: center; margin-bottom: 15px; animation: floatMobile 6s ease-in-out infinite; opacity: 0.8;">
+                            <i class="fa-solid fa-om" style="color: var(--accent-gold); font-size: 18px;"></i>
+                        </div>
+                        <h3 style="font-family: var(--font-heading); font-size: 18px; font-weight: 400; color: var(--text-primary); margin: 0 0 8px 0; letter-spacing: 0.5px; font-style: italic;">Where Heritage Meets Union</h3>
+                        <p style="font-size: 9px; color: var(--text-muted); max-width: 320px; margin: 0 auto; line-height: 1.5; letter-spacing: 0.2px;">A sanctuary for South Indian traditions, sacred astrology alignments, and editorial bridal journals.</p>
+                        <div style="margin-top: 15px; background: linear-gradient(135deg, #d4af37 0%, #aa7c11 100%); color: #000; padding: 6px 16px; border-radius: 20px; font-size: 8px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">Begin Journey</div>
+                    </div>
+                </div>
+            `;
+            mobileMockHtml = `
+                <div style="background: #06070a; width: 100%; height: 100%; padding: 45px 15px 15px 15px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: center; border: 1px solid rgba(212, 175, 55, 0.1); position: relative;">
+                    <div style="font-family: var(--font-heading); font-size: 11px; font-weight: 700; color: var(--accent-gold); margin-bottom: 25px; letter-spacing: 1px;">KALYAN SUTRA</div>
+                    <div style="margin: auto 0; display: flex; flex-direction: column; align-items: center;">
+                        <div style="width: 40px; height: 40px; border-radius: 50%; border: 1px dashed var(--accent-gold); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; opacity: 0.8;">
+                            <i class="fa-solid fa-om" style="color: var(--accent-gold); font-size: 14px;"></i>
+                        </div>
+                        <h4 style="font-family: var(--font-heading); font-size: 14px; font-weight: 400; color: var(--text-primary); margin: 0 0 6px 0; font-style: italic;">Where Heritage Meets Union</h4>
+                        <p style="font-size: 8px; color: var(--text-muted); line-height: 1.4; margin-bottom: 15px;">Sacred South Indian Matrimonials & Astrological Wisdom</p>
+                        <div style="background: linear-gradient(135deg, #d4af37 0%, #aa7c11 100%); color: #000; padding: 5px 12px; border-radius: 20px; font-size: 7px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">Begin Journey</div>
+                    </div>
+                </div>
+            `;
+        } else if (projectKey === "clinilaunch") {
+            desktopMockHtml = `
+                <div style="background: #090a0f; width: 100%; height: 100%; padding: 25px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: left;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px; margin-bottom: 15px;">
+                        <div style="font-size: 13px; font-weight: 700; color: #10b981; display: flex; align-items: center; gap: 6px;">
+                            <i class="fa-solid fa-notes-medical"></i> CLINILAUNCH
+                        </div>
+                        <div style="font-size: 9px; color: var(--text-muted); display: flex; gap: 15px;">
+                            <span style="color:#10b981; font-weight:bold;">Find Doctor</span>
+                            <span>Clinics</span>
+                            <span>Verified</span>
+                        </div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; margin-bottom: 15px; display: flex; gap: 10px; align-items: center;">
+                        <i class="fa-solid fa-magnifying-glass" style="color: #10b981; font-size: 11px;"></i>
+                        <div style="font-size: 10px; color: var(--text-secondary); flex-grow: 1;">Search cardiologists, pediatricians, clinics...</div>
+                        <div style="background: #10b981; color: white; padding: 4px 10px; border-radius: 4px; font-size: 9px; font-weight: bold;">SEARCH</div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                        <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 10px; display: flex; gap: 10px;">
+                            <div style="width: 28px; height: 28px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 12px;"><i class="fa-solid fa-user-doctor"></i></div>
+                            <div>
+                                <h4 style="font-size: 10px; margin: 0; color: var(--text-primary);">Dr. Sarah Jenkins</h4>
+                                <p style="font-size: 8px; margin: 1px 0; color: #10b981; font-weight: bold;">Cardiologist</p>
+                                <span style="font-size: 8px; color: var(--text-muted);"><i class="fa-solid fa-star" style="color: #fbbf24; font-size:7px;"></i> 4.9 (124 reviews)</span>
+                            </div>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 10px; display: flex; gap: 10px;">
+                            <div style="width: 28px; height: 28px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 12px;"><i class="fa-solid fa-user-doctor"></i></div>
+                            <div>
+                                <h4 style="font-size: 10px; margin: 0; color: var(--text-primary);">Dr. Michael Chen</h4>
+                                <p style="font-size: 8px; margin: 1px 0; color: #10b981; font-weight: bold;">Pediatrician</p>
+                                <span style="font-size: 8px; color: var(--text-muted);"><i class="fa-solid fa-star" style="color: #fbbf24; font-size:7px;"></i> 4.8 (93 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            mobileMockHtml = `
+                <div style="background: #090a0f; width: 100%; height: 100%; padding: 45px 15px 15px 15px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: left;">
+                    <div style="font-size: 11px; font-weight: 700; color: #10b981; margin-bottom: 15px; text-align: center;"><i class="fa-solid fa-notes-medical"></i> CLINILAUNCH</div>
+                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 10px; border-radius: 6px; margin-bottom: 15px; display: flex; gap: 8px; align-items: center;">
+                        <i class="fa-solid fa-magnifying-glass" style="color: #10b981; font-size: 9px;"></i>
+                        <div style="font-size: 9px; color: var(--text-muted); flex-grow: 1;">Search doctors...</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 12px; display: flex; gap: 10px;">
+                        <div style="width: 28px; height: 28px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 12px;"><i class="fa-solid fa-user-doctor"></i></div>
+                        <div>
+                            <h4 style="font-size: 10px; margin: 0; color: var(--text-primary);">Dr. Sarah Jenkins</h4>
+                            <p style="font-size: 8px; margin: 1px 0; color: #10b981; font-weight: bold;">Cardiologist</p>
+                            <span style="font-size: 8px; color: var(--text-muted);"><i class="fa-solid fa-star" style="color: #fbbf24; font-size:7px;"></i> 4.9</span>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+        
+        document.getElementById("desktopMockupContent").innerHTML = desktopMockHtml;
+        document.getElementById("mobileMockupContent").innerHTML = mobileMockHtml;
+        
+        // Inject Live Website Button
+        const liveBtnWrapper = document.getElementById("liveButtonWrapper");
+        if (project.liveUrl) {
+            liveBtnWrapper.innerHTML = `
+                <a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 12px 28px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
+                    VISIT LIVE WEBSITE <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 11px;"></i>
+                </a>
+            `;
+        } else {
+            liveBtnWrapper.innerHTML = "";
+        }
+        
+        // Inject Checklist Highlights
+        const highlightsContainer = document.getElementById("highlightsList");
+        highlightsContainer.innerHTML = "";
+        project.highlights.forEach(hl => {
+            highlightsContainer.innerHTML += `
+                <div class="highlight-item">
+                    <i class="fa-solid fa-check"></i> ${hl}
+                </div>
+            `;
+        });
+        
+        // Inject Outcomes & Stats
+        const statsContainer = document.getElementById("outcomeStats");
+        statsContainer.innerHTML = "";
+        project.outcomes.forEach(stat => {
+            statsContainer.innerHTML += `
+                <div class="stat-item-box">
+                    <span class="stat-number">${stat.number}</span>
+                    <span class="stat-label">${stat.label}</span>
+                </div>
+            `;
+        });
+        
+        // Inject Content Showcases dynamically
+        const showcaseSection = document.getElementById("contentShowcaseSection");
+        const tabsContainer = document.getElementById("contentShowcaseTabs");
+        const panesContainer = document.getElementById("contentShowcasePanes");
+        
+        if (project.contentShowcase && project.contentShowcase.length > 0) {
+            showcaseSection.style.display = "block";
+            tabsContainer.innerHTML = "";
+            panesContainer.innerHTML = "";
+            
+            project.contentShowcase.forEach((item, index) => {
+                const isActive = index === 0 ? "active" : "";
+                
+                // Add tab nav button
+                tabsContainer.innerHTML += `
+                    <button class="cs-tab-btn ${isActive}" onclick="switchCSPane(event, 'pane-${index}')">
+                        ${item.tabName}
+                    </button>
+                `;
+                
+                // Construct inner pane content according to item type
+                let paneInnerHtml = "";
+                if (item.type === "blog") {
+                    paneInnerHtml = `
+                        <div class="editorial-blog-box">
+                            <h3 class="editorial-blog-title">${item.title}</h3>
+                            <div class="editorial-blog-body">${item.body}</div>
+                        </div>
+                    `;
+                } else if (item.type === "instagram") {
+                    let slideCardsHtml = "";
+                    let dotsHtml = "";
+                    
+                    item.slides.forEach((slide, sIdx) => {
+                        const sActive = sIdx === 0 ? "active" : "";
+                        slideCardsHtml += `
+                            <div class="insta-slide ${sActive}" data-slide-index="${sIdx}">
+                                <h3>${slide.title}</h3>
+                                <p>${slide.text}</p>
+                            </div>
+                        `;
+                        dotsHtml += `<span class="insta-dot ${sActive}" onclick="goIgSlide(${sIdx})"></span>`;
+                    });
+                    
+                    paneInnerHtml = `
+                        <div class="insta-viewer-card">
+                            <div class="insta-header">
+                                <div class="insta-avatar">${project.name.substring(0, 2).toUpperCase()}</div>
+                                <div class="insta-username">${project.name.toLowerCase().replace(/ /g, "")}</div>
+                            </div>
+                            <div class="insta-slides-container">
+                                ${slideCardsHtml}
+                            </div>
+                            <div class="insta-nav">
+                                <button class="insta-btn" onclick="prevIgSlide()"><i class="fa-solid fa-chevron-left"></i> Prev</button>
+                                <div class="insta-dots">
+                                    ${dotsHtml}
+                                </div>
+                                <button class="insta-btn" onclick="nextIgSlide()">Next <i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    `;
+                } else if (item.type === "email") {
+                    paneInnerHtml = `
+                        <div class="email-mockup-box">
+                            <div class="email-header-pane">
+                                <div><strong>From:</strong> ${item.from}</div>
+                                <div><strong>Subject:</strong> ${item.subject}</div>
+                            </div>
+                            <div class="email-body-pane">${item.body}</div>
+                        </div>
+                    `;
+                } else if (item.type === "brand") {
+                    paneInnerHtml = `
+                        <div class="brand-story-viewer">
+                            <h3 style="font-family: var(--font-heading); color: var(--accent-gold); font-size: 18px; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">Core Brand Narrative</h3>
+                            <p style="font-size: 15px; line-height: 1.8; color: var(--text-secondary); font-style: italic;">
+                                "${item.narrative}"
+                            </p>
+                        </div>
+                    `;
+                } else if (item.type === "script") {
+                    paneInnerHtml = `
+                        <div class="script-box">
+                            ${item.body}
+                        </div>
+                    `;
+                }
+                
+                // Add pane wrapper
+                panesContainer.innerHTML += `
+                    <div id="pane-${index}" class="cs-showcase-pane ${isActive}">
+                        ${paneInnerHtml}
+                    </div>
+                `;
+            });
+        }
+        
+        // Navigation between Case Studies
+        const projectKeys = Object.keys(caseStudiesData);
+        const nextKey = project.nextKey || "kalyan-sutra";
+        const nextProject = caseStudiesData[nextKey];
+        
+        document.getElementById("nextProjectName").innerText = nextProject.name + " (" + nextProject.industry + ")";
+        document.getElementById("nextProjectLink").setAttribute("href", `case-study.html?project=${nextKey}`);
+        
+        // Tab Pane Switcher inside Content Showcase
+        function switchCSPane(evt, paneId) {
+            var i, panes, buttons;
+            panes = document.getElementsByClassName("cs-showcase-pane");
+            for (i = 0; i < panes.length; i++) {
+                panes[i].classList.remove("active");
+                panes[i].style.display = "none";
+            }
+            buttons = document.getElementsByClassName("cs-tab-btn");
+            for (i = 0; i < buttons.length; i++) {
+                buttons[i].classList.remove("active");
+            }
+            document.getElementById(paneId).style.display = "block";
+            setTimeout(() => {
+                document.getElementById(paneId).classList.add("active");
+            }, 10);
+            evt.currentTarget.classList.add("active");
+        }
+        
+        // Instagram Slides controls for dynamically loaded slides
+        let currentInstaSlide = 0;
+        
+        function getActivePaneSlides() {
+            // Find slides inside the currently visible active pane
+            const activePane = document.querySelector(".cs-showcase-pane.active");
+            if (!activePane) return { slides: [], dots: [] };
+            const slides = activePane.getElementsByClassName("insta-slide");
+            const dots = activePane.getElementsByClassName("insta-dot");
+            return { slides, dots };
+        }
+        
+        function updateIgSlideDisplay(index) {
+            const { slides, dots } = getActivePaneSlides();
+            if (slides.length === 0) return;
+            
+            if (index < 0) index = slides.length - 1;
+            if (index >= slides.length) index = 0;
+            
+            currentInstaSlide = index;
+            
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].classList.remove("active");
+                dots[i].classList.remove("active");
+            }
+            slides[currentInstaSlide].classList.add("active");
+            dots[currentInstaSlide].classList.add("active");
+        }
+        
+        function nextIgSlide() {
+            updateIgSlideDisplay(currentInstaSlide + 1);
+        }
+        
+        function prevIgSlide() {
+            updateIgSlideDisplay(currentInstaSlide - 1);
+        }
+        
+        function goIgSlide(index) {
+            updateIgSlideDisplay(index);
+        }
+    </script>
+</body>
+</html>

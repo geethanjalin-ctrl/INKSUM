@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Brand Messaging & Identity Strategy by INKSUM. Align your business core values, tagline hooks, brand story sheets, and content frameworks.">
-    <title>Brand Messaging Strategy | INKSUM</title>
+    <meta name="description" content="Brand Strategy & Messaging by INKSUM. Defining your digital identity, core narrative, and voice guidelines.">
+    <title>Brand Strategy | INKSUM Creative Studio</title>
     
     <!-- Tab Icon (Monogram) -->
     <link rel="icon" type="image/png" href="Monogram.png">
@@ -12,13 +12,141 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Custom Brand Strategy Page Styles -->
+    <style>
+        .service-detail-section {
+            padding: 90px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .overview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        /* Editorial Strategy Grid layout */
+        .strategy-editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 40px;
+        }
+        
+        .editorial-panel {
+            background: linear-gradient(180deg, rgba(255,255,255,0.01) 0%, rgba(0,0,0,0) 100%);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 40px;
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 280px;
+        }
+        
+        .editorial-panel:hover {
+            border-color: var(--border-gold);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+            transform: translateY(-2px);
+        }
+        
+        .panel-num {
+            font-family: var(--font-heading);
+            font-size: 14px;
+            color: var(--accent-gold);
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .editorial-panel h3 {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 14px;
+            line-height: 1.3;
+        }
+        
+        .editorial-panel p {
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            flex-grow: 1;
+        }
+        
+        .brand-pillars-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 50px;
+            margin-top: 60px;
+        }
+        
+        .pillars-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .pillar-item h4 {
+            font-family: var(--font-heading);
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .pillar-item h4 i {
+            color: var(--accent-gold);
+            font-size: 14px;
+        }
+        
+        .pillar-item p {
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+        
+        @media (max-width: 991px) {
+            .overview-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .strategy-editorial-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .pillars-list {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .brand-pillars-box {
+                padding: 30px 20px;
+            }
+            .pillars-list {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
 </head>
 <body>
     <div class="page-wrapper">
@@ -37,47 +165,39 @@
             </a>
             
             <nav class="nav-menu" id="navMenu">
-                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#hero" class="nav-link">Home</a>
                 <div class="nav-item has-dropdown">
-                    <a href="#" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
                     <div class="mega-menu">
                         <div class="mega-menu-grid">
-                            <div class="mega-column">
-                                <a href="web-development.html" class="mega-column-title">Website Design & Development</a>
-                                <p class="mega-column-desc">Speed-optimized layouts and custom digital code.</p>
-                                <ul class="mega-list">
-                                    <li><a href="web-development.html#business">Business Websites</a></li>
-                                    <li><a href="web-development.html#portfolio">Portfolio Websites</a></li>
-                                    <li><a href="web-development.html#landing">Landing Pages</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="content-writing.html" class="mega-column-title">Copywriting & Content</a>
-                                <p class="mega-column-desc">High-impact brand copy that sells and engages.</p>
-                                <ul class="mega-list">
-                                    <li><a href="content-writing.html#copy">Website Copy</a></li>
-                                    <li><a href="content-writing.html#about">About Us Pages</a></li>
-                                    <li><a href="content-writing.html#services">Service Pages</a></li>
-                                    <li><a href="content-writing.html#blogs">SEO Blogs</a></li>
-                                    <li><a href="content-writing.html#ads">Ad Scripts</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="brand-messaging.html" class="mega-column-title">Brand Messaging</a>
-                                <p class="mega-column-desc">Core strategies defining your brand's digital identity.</p>
-                                <ul class="mega-list">
-                                    <li><a href="brand-messaging.html#story">Brand Story</a></li>
-                                    <li><a href="brand-messaging.html#tagline">Tagline</a></li>
-                                    <li><a href="brand-messaging.html#mission">Mission & Vision</a></li>
-                                    <li><a href="brand-messaging.html#strategy">Content Strategy</a></li>
-                                </ul>
-                            </div>
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
                         </div>
                     </div>
                 </div>
-                <a href="index.html#portfolio" class="nav-link">Websites</a>
-                <a href="index.html#blogs" class="nav-link">Blogs</a>
-                <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="insights.html" class="nav-link">Insights</a>
                 <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
             </nav>
             
@@ -96,206 +216,185 @@
     <section class="child-hero">
         <div class="container">
             <div class="badge-container">
-                <span class="hero-badge">Service Spotlight</span>
+                <span class="hero-badge">Service offering</span>
             </div>
-            <h1 class="child-hero-title gradient-text">Brand Messaging</h1>
+            <h1 class="child-hero-title gradient-text">Brand Strategy</h1>
             <p class="child-hero-desc">
-                Defining the core identity, brand hook, mission statement, and section-by-section content strategy that unifies your brand narrative across the web.
+                Defining your voice, story, and digital blueprint to command authority and scale with intent.
             </p>
         </div>
     </section>
 
-    <!-- Child Page Body Grid Section -->
-    <section class="child-content-section">
+    <!-- Overview Section -->
+    <section class="service-detail-section">
         <div class="container">
-            <div class="child-grid">
-                
-                <!-- Left Column Sticky Image Showcase -->
-                <div class="showcase-image-card reveal">
-                    <img src="brand_messaging_showcase.png" alt="Brand Messaging and Strategy Showcase Image by INKSUM">
+            <div class="overview-grid">
+                <div class="reveal">
+                    <span class="cs-subtitle-label">Overview</span>
+                    <h2 class="cs-title-text" style="font-size: 36px;">Strategy Precedes Creativity</h2>
+                    <p class="cs-body-text">
+                        A beautiful interface and sharp copy are ineffective if they point in the wrong direction. Before we write code or write copy, we define the strategic foundations: Who does your brand serve? Why should they care? What tone commands their attention?
+                    </p>
+                    <p class="cs-body-text">
+                        We construct comprehensive strategy roadmaps, outlining your brand stories, custom taglines, core missions, and content distribution plans.
+                    </p>
                 </div>
-                
-                <!-- Right Column Sub-services Listing -->
-                <div class="sub-services-list">
-                    
-                    <!-- Sub service 1 -->
-                    <div class="sub-service-card reveal" id="story">
-                        <div class="sub-service-header">
-                            <h3>Brand Story</h3>
-                            <i class="fa-solid fa-book-open sub-service-icon"></i>
-                        </div>
-                        <p>
-                            What defines your company's core values? We draft a brand story sheet that connects your founding principles directly with your customers. Aligning voice parameters and value declarations, we clarify why your company is the best choice for your clients.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Distinctive Brand Tone</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Core Value Clarification</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Company Identity Pitch</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Market Positioning Angles</li>
-                        </ul>
+                <div class="reveal">
+                    <div class="showcase-image-card" style="margin-top: 0;">
+                        <img src="brand_messaging_showcase.png" alt="Brand Messaging and Strategy by INKSUM">
                     </div>
-
-                    <!-- Sub service 2 -->
-                    <div class="sub-service-card reveal" id="tagline">
-                        <div class="sub-service-header">
-                            <h3>Tagline</h3>
-                            <i class="fa-solid fa-quote-right sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Summarize your company's core values in under 5 words. We design high-impact taglines (like INKSUM's *"From content to click"*) that explain your deliverables instantly. We provide a range of options optimized to resonate with your demographic.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Short Slogan Options</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Instant Deliverable Clarity</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Rhythmic and Catchy Phrasing</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Unique Hook Positioning</li>
-                        </ul>
-                    </div>
-
-                    <!-- Sub service 3 -->
-                    <div class="sub-service-card reveal" id="mission">
-                        <div class="sub-service-header">
-                            <h3>Mission & Vision</h3>
-                            <i class="fa-solid fa-eye sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Establish long-term focus. We write crisp mission and vision declarations that clarify your immediate targets and outline your future direction. Perfect for presenting inside proposal slides, company profiles, or About Us pages.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Value-Led Purpose Statements</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Clear Future-State Vision</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Dynamic Brand declarations</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Alignment With Targets</li>
-                        </ul>
-                    </div>
-
-                    <!-- Sub service 4 -->
-                    <div class="sub-service-card reveal" id="strategy">
-                        <div class="sub-service-header">
-                            <h3>Website Content Strategy</h3>
-                            <i class="fa-solid fa-map sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Map out your website's narrative hierarchy. We design sitemap frameworks and section-by-section outlines to structure how users move through your pages. We plan out copywriting targets before coding begins, ensuring a unified customer journey.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Sitemap Page Layouts</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Section Content Frameworks</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> User Journey Content Map</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Keyword Rank Strategy</li>
-                        </ul>
-                    </div>
-
                 </div>
             </div>
-            
-            <!-- Direct Social Links Pill Grid -->
-            <div class="social-contact-wrapper reveal">
-                <h3 class="social-pills-title">Connect Directly Via Your Preferred Channel</h3>
-                <div class="social-pills-container">
-                    <a href="mailto:inksum.studio@gmail.com" class="social-pill-btn gmail">
-                        <i class="fa-solid fa-envelope"></i> Gmail
-                    </a>
-                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="social-pill-btn whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                    </a>
-                    <a href="https://instagram.com/inksum.studio" target="_blank" rel="noopener noreferrer" class="social-pill-btn instagram">
-                        <i class="fa-brands fa-instagram"></i> Instagram
-                    </a>
-                    <a href="https://linkedin.com/in/inksum-studio" target="_blank" rel="noopener noreferrer" class="social-pill-btn linkedin">
-                        <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                    </a>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <!-- Custom Contact Form Section -->
-    <section class="contact-section" id="contact">
-        <div class="container contact-container">
-            <div class="contact-info reveal">
-                <span class="section-subtitle">Define Your Message</span>
-                <h2 class="section-title">Ready to align your brand voice?</h2>
-                <p class="contact-description">
-                    Fill out the form with details on your company's core values, brand goals, and target demographic. Let's design a framework that clarifies your identity across all platforms.
-                </p>
-                <div class="contact-details">
-                    <div class="contact-detail-item">
-                        <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <span>Email Us</span>
-                            <p>inksum.studio@gmail.com</p>
-                        </div>
+    <!-- Brand Strategy Columns -->
+    <section class="service-detail-section" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 30px auto;">
+                <span class="section-subtitle">The Blueprint</span>
+                <h2 class="section-title" style="font-size: 32px;">Strategy Deliverables</h2>
+                <p style="color: var(--text-muted); font-size: 14px;">An editorial breakdown of the strategic components we configure for boutique brands.</p>
+            </div>
+            
+            <div class="strategy-editorial-grid reveal">
+                <!-- Panel 1 -->
+                <div class="editorial-panel">
+                    <div>
+                        <span class="panel-num">01 / STYLES</span>
+                        <h3>Brand Story & Message</h3>
                     </div>
-                    <div class="contact-detail-item">
-                        <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
-                        <div>
-                            <span>WhatsApp Support</span>
-                            <p>+91 98765 43210</p>
-                        </div>
+                    <p>We document your historical roots, values, and client commitments into a cohesive narrative that establishes authority.</p>
+                </div>
+                <!-- Panel 2 -->
+                <div class="editorial-panel">
+                    <div>
+                        <span class="panel-num">02 / CORE</span>
+                        <h3>Mission & Vision</h3>
+                    </div>
+                    <p>We define the values that drive your business operations, framing your long-term roadmap transparently for investors and partners.</p>
+                </div>
+                <!-- Panel 3 -->
+                <div class="editorial-panel">
+                    <div>
+                        <span class="panel-num">03 / VOICE</span>
+                        <h3>Tone of Voice Guidelines</h3>
+                    </div>
+                    <p>We establish specific tone boundaries, ensuring all public copies (sites, emails, scripts) remain consistent and recognizable.</p>
+                </div>
+                <!-- Panel 4 -->
+                <div class="editorial-panel">
+                    <div>
+                        <span class="panel-num">04 / HOOK</span>
+                        <h3>Tagline Creation</h3>
+                    </div>
+                    <p>We craft short, memorable slogans that sum up your brand purpose instantly. Just like "From Concept to Click."</p>
+                </div>
+                <!-- Panel 5 -->
+                <div class="editorial-panel">
+                    <div>
+                        <span class="panel-num">05 / PATH</span>
+                        <h3>Content Strategy</h3>
+                    </div>
+                    <p>We research local keyword volumes and symptom searches, structuring a publishing map that drives organic search engine rankings.</p>
+                </div>
+                <!-- Panel 6 -->
+                <div class="editorial-panel">
+                    <div>
+                        <span class="panel-num">06 / FLOW</span>
+                        <h3>Brand Communication</h3>
+                    </div>
+                    <p>We map out standard customer communications, including onboarding scripts, inbox sequences, and direct call workflows.</p>
+                </div>
+            </div>
+            
+            <!-- Brand Pillars Block -->
+            <div class="brand-pillars-box reveal">
+                <h3 style="font-family: var(--font-heading); font-size: 22px; color: var(--text-primary); text-align: center; text-transform: uppercase; letter-spacing: 1px;">The 4 Pillars of Brand Authority</h3>
+                <div class="pillars-list">
+                    <div class="pillar-item">
+                        <h4><i class="fa-solid fa-circle-check"></i> Clarity</h4>
+                        <p>Eliminating clinical jargon. Explaining services simply so prospects understand instantly.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4><i class="fa-solid fa-circle-check"></i> Proximity</h4>
+                        <p>Mapping search terms to localized geographic targets to drive qualified neighborhood clicks.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4><i class="fa-solid fa-circle-check"></i> Premium Vibe</h4>
+                        <p>Using elegant layouts, signature typography, and luxury aesthetics to convey quality value.</p>
+                    </div>
+                    <div class="pillar-item">
+                        <h4><i class="fa-solid fa-circle-check"></i> Conversion</h4>
+                        <p>Designing focused call-to-actions, ensuring every reader journey leads to direct client action.</p>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="contact-form-wrapper reveal">
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <label for="name" class="form-label">Full Name</label>
-                        <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+    <!-- Call to Action Form -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container">
+            <div class="contact-container reveal">
+                <div class="contact-info">
+                    <span class="section-subtitle">Start Your Strategy Project</span>
+                    <h2 class="section-title">Ready to align your brand identity?</h2>
+                    <p class="contact-desc">
+                        Fill out the form with your business details, target audience, and market challenges. Let's outline a roadmap for digital growth.
+                    </p>
+                    <div class="contact-direct">
+                        <a href="mailto:hello@inksum.com" class="direct-link"><i class="fa-regular fa-envelope"></i> hello@inksum.com</a>
                     </div>
-                    <div class="form-group">
-                        <label for="email" class="form-label">Email Address</label>
-                        <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="brand-type" class="form-label">Brand Service Needed</label>
-                        <select id="brand-type" class="form-input" required>
-                            <option value="story" selected>Brand Story & Identity</option>
-                            <option value="tagline">Tagline Hooks</option>
-                            <option value="mission">Mission & Vision Statements</option>
-                            <option value="strategy">Content & Sitemap Strategy</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
-                        <textarea id="message" class="form-input form-textarea" placeholder="Include details on what you sell, your target competitors, your company values, and what messaging problems you are looking to solve..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-submit">
-                        Submit Brand Request <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                    <div class="form-success-msg" id="successMsg">
-                        <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been sent. We'll be in touch soon.
-                    </div>
-                </form>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="Include details like your business sector, target audiences, and brand positioning challenges..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Submit Strategy Request <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success-msg" id="successMsg">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been sent. We'll be in touch soon.
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-container">
+        <div class="container footer-container footer-flex-layout">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo">
+                <a href="index.html#hero" class="footer-logo">
                     <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
-                    <span>INKSUM</span>
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
                 </a>
-                <p class="footer-tagline">From content to click.</p>
             </div>
             
-            <div class="footer-links">
-                <div class="footer-link-group">
-                    <h4>Navigate</h4>
-                    <a href="index.html#about">About</a>
-                    <a href="index.html#services">Services</a>
-                    <a href="index.html#portfolio">Websites</a>
-                </div>
-                <div class="footer-link-group">
-                    <h4>Portfolio</h4>
-                    <a href="index.html#blogs">Blogs</a>
-                    <a href="index.html#testimonials">Clients</a>
-                    <a href="#contact">Contact</a>
-                </div>
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
         </div>
         <div class="footer-bottom">

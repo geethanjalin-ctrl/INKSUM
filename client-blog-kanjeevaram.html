@@ -113,6 +113,37 @@
         .article-meta strong {
             color: var(--text-secondary);
         }
+        
+        @media (max-width: 480px) {
+            .portfolio-banner {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+                padding: 20px;
+            }
+            
+            .article-body {
+                font-size: 15px;
+                line-height: 1.7;
+            }
+            
+            .article-body h2 {
+                font-size: 22px;
+                margin-top: 35px;
+            }
+            
+            .article-pullquote {
+                font-size: 18px;
+                padding-left: 16px;
+                margin: 30px 0;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 8px;
+                margin-bottom: 30px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -132,47 +163,39 @@
             </a>
             
             <nav class="nav-menu" id="navMenu">
-                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#hero" class="nav-link">Home</a>
                 <div class="nav-item has-dropdown">
-                    <a href="#" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
                     <div class="mega-menu">
                         <div class="mega-menu-grid">
-                            <div class="mega-column">
-                                <a href="web-development.html" class="mega-column-title">Website Design & Development</a>
-                                <p class="mega-column-desc">Speed-optimized layouts and custom digital code.</p>
-                                <ul class="mega-list">
-                                    <li><a href="web-development.html#business">Business Websites</a></li>
-                                    <li><a href="web-development.html#portfolio">Portfolio Websites</a></li>
-                                    <li><a href="web-development.html#landing">Landing Pages</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="content-writing.html" class="mega-column-title">Copywriting & Content</a>
-                                <p class="mega-column-desc">High-impact brand copy that sells and engages.</p>
-                                <ul class="mega-list">
-                                    <li><a href="content-writing.html#copy">Website Copy</a></li>
-                                    <li><a href="content-writing.html#about">About Us Pages</a></li>
-                                    <li><a href="content-writing.html#services">Service Pages</a></li>
-                                    <li><a href="content-writing.html#blogs">SEO Blogs</a></li>
-                                    <li><a href="content-writing.html#ads">Ad Scripts</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="brand-messaging.html" class="mega-column-title">Brand Messaging</a>
-                                <p class="mega-column-desc">Core strategies defining your brand's digital identity.</p>
-                                <ul class="mega-list">
-                                    <li><a href="brand-messaging.html#story">Brand Story</a></li>
-                                    <li><a href="brand-messaging.html#tagline">Tagline</a></li>
-                                    <li><a href="brand-messaging.html#mission">Mission & Vision</a></li>
-                                    <li><a href="brand-messaging.html#strategy">Content Strategy</a></li>
-                                </ul>
-                            </div>
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
                         </div>
                     </div>
                 </div>
-                <a href="index.html#portfolio" class="nav-link">Websites</a>
-                <a href="index.html#blogs" class="nav-link">Blogs</a>
-                <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#blogs" class="nav-link">Insights</a>
                 <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
             </nav>
             
@@ -402,28 +425,25 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-container">
+        <div class="container footer-container footer-flex-layout">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo">
+                <a href="index.html#hero" class="footer-logo">
                     <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
-                    <span>INKSUM</span>
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
                 </a>
-                <p class="footer-tagline">From content to click.</p>
             </div>
             
-            <div class="footer-links">
-                <div class="footer-link-group">
-                    <h4>Navigate</h4>
-                    <a href="index.html#about">About</a>
-                    <a href="index.html#services">Services</a>
-                    <a href="index.html#portfolio">Websites</a>
-                </div>
-                <div class="footer-link-group">
-                    <h4>Portfolio</h4>
-                    <a href="index.html#blogs">Blogs</a>
-                    <a href="index.html#testimonials">Clients</a>
-                    <a href="#contact">Contact</a>
-                </div>
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
         </div>
         <div class="footer-bottom">

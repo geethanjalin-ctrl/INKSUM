@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Website Design & Development by INKSUM. Custom, fast, responsive websites for small businesses and portfolio platforms that convert.">
-    <title>Website Design & Development | INKSUM</title>
+    <meta name="description" content="Website Design & Development by INKSUM. Custom websites engineered for speed, responsiveness, and conversions.">
+    <title>Website Design & Development | INKSUM Creative Studio</title>
     
     <!-- Tab Icon (Monogram) -->
     <link rel="icon" type="image/png" href="Monogram.png">
@@ -12,13 +12,182 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Custom Service Page Styles -->
+    <style>
+        .service-detail-section {
+            padding: 90px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .overview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .service-benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .benefit-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 30px;
+            transition: var(--transition-smooth);
+        }
+        
+        .benefit-card:hover {
+            border-color: var(--border-gold);
+            transform: translateY(-2px);
+            background: var(--bg-surface-elevated);
+        }
+        
+        .benefit-icon {
+            font-size: 24px;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+        
+        .benefit-card h3 {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+        
+        .benefit-card p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+        
+        /* Deliverables Grid */
+        .deliverables-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .deliverable-card {
+            border: 1px solid var(--border-light);
+            background: rgba(255,255,255,0.01);
+            border-radius: 12px;
+            padding: 30px;
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            transition: var(--transition-smooth);
+        }
+        
+        .deliverable-card:hover {
+            border-color: rgba(223, 186, 107, 0.3);
+            background: rgba(255,255,255,0.02);
+        }
+        
+        .deliverable-num {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            opacity: 0.6;
+        }
+        
+        .deliverable-info h3 {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+        
+        .deliverable-info p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+        
+        /* FAQ Styles */
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto 0 auto;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid var(--border-light);
+            padding: 24px 0;
+        }
+        
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            width: 100%;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 600;
+            text-align: left;
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+            padding-top: 0;
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            opacity: 1;
+            padding-top: 16px;
+        }
+        
+        .faq-icon {
+            font-size: 14px;
+            color: var(--accent-gold);
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+        
+        @media (max-width: 991px) {
+            .overview-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .service-benefits-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .deliverables-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
 </head>
 <body>
     <div class="page-wrapper">
@@ -37,47 +206,39 @@
             </a>
             
             <nav class="nav-menu" id="navMenu">
-                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#hero" class="nav-link">Home</a>
                 <div class="nav-item has-dropdown">
-                    <a href="#" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
                     <div class="mega-menu">
                         <div class="mega-menu-grid">
-                            <div class="mega-column">
-                                <a href="web-development.html" class="mega-column-title">Website Design & Development</a>
-                                <p class="mega-column-desc">Speed-optimized layouts and custom digital code.</p>
-                                <ul class="mega-list">
-                                    <li><a href="web-development.html#business">Business Websites</a></li>
-                                    <li><a href="web-development.html#portfolio">Portfolio Websites</a></li>
-                                    <li><a href="web-development.html#landing">Landing Pages</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="content-writing.html" class="mega-column-title">Copywriting & Content</a>
-                                <p class="mega-column-desc">High-impact brand copy that sells and engages.</p>
-                                <ul class="mega-list">
-                                    <li><a href="content-writing.html#copy">Website Copy</a></li>
-                                    <li><a href="content-writing.html#about">About Us Pages</a></li>
-                                    <li><a href="content-writing.html#services">Service Pages</a></li>
-                                    <li><a href="content-writing.html#blogs">SEO Blogs</a></li>
-                                    <li><a href="content-writing.html#ads">Ad Scripts</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="brand-messaging.html" class="mega-column-title">Brand Messaging</a>
-                                <p class="mega-column-desc">Core strategies defining your brand's digital identity.</p>
-                                <ul class="mega-list">
-                                    <li><a href="brand-messaging.html#story">Brand Story</a></li>
-                                    <li><a href="brand-messaging.html#tagline">Tagline</a></li>
-                                    <li><a href="brand-messaging.html#mission">Mission & Vision</a></li>
-                                    <li><a href="brand-messaging.html#strategy">Content Strategy</a></li>
-                                </ul>
-                            </div>
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
                         </div>
                     </div>
                 </div>
-                <a href="index.html#portfolio" class="nav-link">Websites</a>
-                <a href="index.html#blogs" class="nav-link">Blogs</a>
-                <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="insights.html" class="nav-link">Insights</a>
                 <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
             </nav>
             
@@ -96,189 +257,279 @@
     <section class="child-hero">
         <div class="container">
             <div class="badge-container">
-                <span class="hero-badge">Service Spotlight</span>
+                <span class="hero-badge">Service offering</span>
             </div>
             <h1 class="child-hero-title gradient-text">Website Design & Development</h1>
             <p class="child-hero-desc">
-                Engineering high-end custom code and premium visual interfaces designed specifically for small businesses to drive customer engagement and maximize conversions.
+                Engineering custom web applications that load instantly, fit every screen perfectly, and convert visitors into clients.
             </p>
         </div>
     </section>
 
-    <!-- Child Page Body Grid Section -->
-    <section class="child-content-section">
+    <!-- Overview Section -->
+    <section class="service-detail-section">
         <div class="container">
-            <div class="child-grid">
-                
-                <!-- Left Column Sticky Image Showcase -->
-                <div class="showcase-image-card reveal">
-                    <img src="web_design_showcase.png" alt="Website Design and Development Showcase Image by INKSUM">
+            <div class="overview-grid">
+                <div class="reveal">
+                    <span class="cs-subtitle-label">Overview</span>
+                    <h2 class="cs-title-text" style="font-size: 36px;">Web Engineering Built for Small Business Growth</h2>
+                    <p class="cs-body-text">
+                        A website is your 24/7 digital storefront. It is often the first interaction a prospect has with your brand. That's why we don't believe in generic templates, heavy CMS systems, or bloated themes that crawl on mobile screens.
+                    </p>
+                    <p class="cs-body-text">
+                        We build custom, lightweight, and responsive interfaces from scratch. We combine modern aesthetic design with semantic code structure to ensure your website is secure, fast, and optimized for search ranking.
+                    </p>
                 </div>
-                
-                <!-- Right Column Sub-services Listing -->
-                <div class="sub-services-list">
-                    
-                    <!-- Sub service 1 -->
-                    <div class="sub-service-card reveal" id="business">
-                        <div class="sub-service-header">
-                            <h3>Business Websites</h3>
-                            <i class="fa-solid fa-briefcase sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Your company website is your online HQ. We build clean, highly professional websites that establish trust and credibility for your small business. We write structured HTML/CSS coupled with lightweight logic to ensure your site is secure, loads instantly, and showcases your services beautifully.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Speed Optimized Architecture</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Dynamic Contact Systems</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Fully Custom Branding UI</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> SEO Friendly Header tags</li>
-                        </ul>
+                <div class="reveal">
+                    <div class="showcase-image-card" style="margin-top: 0;">
+                        <img src="web_design_showcase.png" alt="Website Design and Development by INKSUM">
                     </div>
-
-                    <!-- Sub service 2 -->
-                    <div class="sub-service-card reveal" id="portfolio">
-                        <div class="sub-service-header">
-                            <h3>Portfolio Websites</h3>
-                            <i class="fa-solid fa-compass-drafting sub-service-icon"></i>
-                        </div>
-                        <p>
-                            For freelancers, designers, and creative artists, visual presence is everything. We design creative studio-grade portfolio websites that showcase your work. Incorporating modern features like glassmorphic cards, custom slider carousels, and scroll animations, we help you wow prospective clients at first glance.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Interactive Gallery Grids</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Smooth Custom Transitions</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Responsive Mockup Frames</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Modern Dark Mode Styling</li>
-                        </ul>
-                    </div>
-
-                    <!-- Sub service 3 -->
-                    <div class="sub-service-card reveal" id="landing">
-                        <div class="sub-service-header">
-                            <h3>Landing Pages</h3>
-                            <i class="fa-solid fa-bolt sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Got a specific marketing campaign, digital product, or service to promote? We construct high-converting, single-page landing layouts optimized for maximum sales action. By aligning layout architecture with strategic call-to-actions, we turn cold visitors into clicks.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Focused Conversion Funnels</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Fast First Input Delay</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Strategic A/B Layout Design</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Lead Form Integrations</li>
-                        </ul>
-                    </div>
-
                 </div>
             </div>
-            
-            <!-- Direct Social Links Pill Grid -->
-            <div class="social-contact-wrapper reveal">
-                <h3 class="social-pills-title">Connect Directly Via Your Preferred Channel</h3>
-                <div class="social-pills-container">
-                    <a href="mailto:inksum.studio@gmail.com" class="social-pill-btn gmail">
-                        <i class="fa-solid fa-envelope"></i> Gmail
-                    </a>
-                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="social-pill-btn whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                    </a>
-                    <a href="https://instagram.com/inksum.studio" target="_blank" rel="noopener noreferrer" class="social-pill-btn instagram">
-                        <i class="fa-brands fa-instagram"></i> Instagram
-                    </a>
-                    <a href="https://linkedin.com/in/inksum-studio" target="_blank" rel="noopener noreferrer" class="social-pill-btn linkedin">
-                        <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                    </a>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <!-- Custom Contact Form Section -->
-    <section class="contact-section" id="contact">
-        <div class="container contact-container">
-            <div class="contact-info reveal">
-                <span class="section-subtitle">Start Your Web Project</span>
-                <h2 class="section-title">Ready to build a premium website?</h2>
-                <p class="contact-description">
-                    Fill out the form with your design ideas, target audience, and business goals. Let's engineer a lightweight, responsive interface that represents your brand.
-                </p>
-                <div class="contact-details">
-                    <div class="contact-detail-item">
-                        <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <span>Email Us</span>
-                            <p>inksum.studio@gmail.com</p>
-                        </div>
+    <!-- Benefits Section -->
+    <section class="service-detail-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <span class="section-subtitle">Why Work With Us</span>
+                <h2 class="section-title" style="font-size: 32px;">The Engineering Benefits</h2>
+            </div>
+            
+            <div class="service-benefits-grid reveal">
+                <!-- Benefit 1 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h3>Fast Loading Speed</h3>
+                    <p>Page speed correlates directly with user retention. We write clean, semantic code that scores 90+ on Core Web Vitals performance benchmarks.</p>
+                </div>
+                <!-- Benefit 2 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h3>Responsive Layouts</h3>
+                    <p>We test every element across various devices, including folded screens and mobile devices, ensuring zero viewport layout clippings.</p>
+                </div>
+                <!-- Benefit 3 -->
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3>Built-in Local SEO</h3>
+                    <p>We structure heading Hierarchies, optimize page load metrics, and map local search tags directly into the directory template files.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="service-detail-section" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <span class="section-subtitle">Workflow</span>
+                <h2 class="section-title" style="font-size: 32px;">The Creative Journey</h2>
+            </div>
+            
+            <div class="service-benefits-grid reveal" style="margin-top: 40px;">
+                <!-- Process 1 -->
+                <div class="benefit-card" style="text-align: center; border-style: dashed;">
+                    <div class="benefit-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>1. Strategy</h3>
+                    <p>Ideas with direction. We analyze search intent, target keywords, and match business goals before drawing mockups.</p>
+                </div>
+                <!-- Process 2 -->
+                <div class="benefit-card" style="text-align: center; border-style: dashed;">
+                    <div class="benefit-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                    <h3>2. Design & Code</h3>
+                    <p>Built for every screen size. We design high-fidelity layouts, followed by custom, lightweight responsive development.</p>
+                </div>
+                <!-- Process 3 -->
+                <div class="benefit-card" style="text-align: center; border-style: dashed;">
+                    <div class="benefit-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>3. Launch</h3>
+                    <p>Ready to scale. We deploy site builds onto reliable hosting services, run testing checks, and register SEO directories.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section class="service-detail-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 10px auto;">
+                <span class="section-subtitle">Deliverables</span>
+                <h2 class="section-title" style="font-size: 32px;">Our Web Capabilities</h2>
+            </div>
+            
+            <div class="deliverables-grid reveal">
+                <!-- Deliverable 1 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">01</span>
+                    <div class="deliverable-info">
+                        <h3>Business Websites</h3>
+                        <p>Establishing digital storefronts that represent core company services and capture client trust instantly.</p>
                     </div>
-                    <div class="contact-detail-item">
-                        <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
-                        <div>
-                            <span>WhatsApp Support</span>
-                            <p>+91 98765 43210</p>
-                        </div>
+                </div>
+                <!-- Deliverable 2 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">02</span>
+                    <div class="deliverable-info">
+                        <h3>Portfolio Websites</h3>
+                        <p>Bespoke interactive platforms for creative photographers, DJs, wellness instructors, and freelancers.</p>
+                    </div>
+                </div>
+                <!-- Deliverable 3 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">03</span>
+                    <div class="deliverable-info">
+                        <h3>Landing Pages</h3>
+                        <p>High-converting layout structures focused on marketing campaigns, sign-ups, and sales action.</p>
+                    </div>
+                </div>
+                <!-- Deliverable 4 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">04</span>
+                    <div class="deliverable-info">
+                        <h3>Corporate Websites</h3>
+                        <p>Highly structured pages detailing organizational frameworks, multi-department divisions, and credentials.</p>
+                    </div>
+                </div>
+                <!-- Deliverable 5 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">05</span>
+                    <div class="deliverable-info">
+                        <h3>Responsive Websites</h3>
+                        <p>Dynamic page adjustments for all viewports, ensuring zero text overlapping or cropped containers.</p>
+                    </div>
+                </div>
+                <!-- Deliverable 6 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">06</span>
+                    <div class="deliverable-info">
+                        <h3>Website Redesign</h3>
+                        <p>Refactoring outdated styles and slow template structures into premium, speed-optimized code layouts.</p>
+                    </div>
+                </div>
+                <!-- Deliverable 7 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">07</span>
+                    <div class="deliverable-info">
+                        <h3>UI/UX Design</h3>
+                        <p>Constructing sleek, luxury aesthetic layouts featuring modern typography and comfortable vertical rhythms.</p>
+                    </div>
+                </div>
+                <!-- Deliverable 8 -->
+                <div class="deliverable-card">
+                    <span class="deliverable-num">08</span>
+                    <div class="deliverable-info">
+                        <h3>Website Optimization</h3>
+                        <p>Optimizing heavy files, compressing code libraries, and caching assets to keep load times under 1 second.</p>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="contact-form-wrapper reveal">
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <label for="name" class="form-label">Full Name</label>
-                        <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+    <!-- FAQ Section -->
+    <section class="service-detail-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 10px auto;">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title" style="font-size: 32px;">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-container reveal">
+                <div class="faq-item">
+                    <button class="faq-question">Do you use templates? <i class="fa-solid fa-chevron-down faq-icon"></i></button>
+                    <div class="faq-answer">
+                        No. Every single line of code is written from scratch, tailored to the client's custom brand identity. We do not use bloated pre-built WordPress themes that slow down page speeds.
                     </div>
-                    <div class="form-group">
-                        <label for="email" class="form-label">Email Address</label>
-                        <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How long does a website project take? <i class="fa-solid fa-chevron-down faq-icon"></i></button>
+                    <div class="faq-answer">
+                        Typically, a custom business page takes 2-4 weeks from initial layout wireframes to final domain launch and SEO directory index checks.
                     </div>
-                    <div class="form-group">
-                        <label for="project-type" class="form-label">Web Project Type</label>
-                        <select id="project-type" class="form-input" required>
-                            <option value="business" selected>Business Website</option>
-                            <option value="portfolio">Portfolio Website</option>
-                            <option value="landing">Landing Page</option>
-                            <option value="other">Custom Web Request</option>
-                        </select>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is the website mobile friendly? <i class="fa-solid fa-chevron-down faq-icon"></i></button>
+                    <div class="faq-answer">
+                        Absolutely. We test our responsive layouts across a matrix of devices including folded screen displays (Samsung Galaxy Z Fold/Flip) and narrow ports (iPhone SE), ensuring a 100% legibility index.
                     </div>
-                    <div class="form-group">
-                        <label for="message" class="form-label">Tell Us About Your Business</label>
-                        <textarea id="message" class="form-input form-textarea" placeholder="Include details like your business sector, visual theme ideas, and desired pages..." required></textarea>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Form -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container">
+            <div class="contact-container reveal">
+                <div class="contact-info">
+                    <span class="section-subtitle">Start Your Web Project</span>
+                    <h2 class="section-title">Ready to build a premium website?</h2>
+                    <p class="contact-desc">
+                        Fill out the form with your design ideas, target audience, and business goals. Let's engineer a lightweight, responsive interface that represents your brand.
+                    </p>
+                    <div class="contact-direct">
+                        <a href="mailto:hello@inksum.com" class="direct-link"><i class="fa-regular fa-envelope"></i> hello@inksum.com</a>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-submit">
-                        Submit Web Request <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                    <div class="form-success-msg" id="successMsg">
-                        <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been sent. We'll be in touch soon.
-                    </div>
-                </form>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="project-type" class="form-label">Web Project Type</label>
+                            <select id="project-type" class="form-input" required>
+                                <option value="business" selected>Business Website</option>
+                                <option value="portfolio">Portfolio Website</option>
+                                <option value="landing">Landing Page</option>
+                                <option value="other">Custom Web Request</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="Include details like your business sector, visual theme ideas, and desired pages..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Submit Web Request <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success-msg" id="successMsg">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been sent. We'll be in touch soon.
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-container">
+        <div class="container footer-container footer-flex-layout">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo">
+                <a href="index.html#hero" class="footer-logo">
                     <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
-                    <span>INKSUM</span>
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
                 </a>
-                <p class="footer-tagline">From content to click.</p>
             </div>
             
-            <div class="footer-links">
-                <div class="footer-link-group">
-                    <h4>Navigate</h4>
-                    <a href="index.html#about">About</a>
-                    <a href="index.html#services">Services</a>
-                    <a href="index.html#portfolio">Websites</a>
-                </div>
-                <div class="footer-link-group">
-                    <h4>Portfolio</h4>
-                    <a href="index.html#blogs">Blogs</a>
-                    <a href="index.html#testimonials">Clients</a>
-                    <a href="#contact">Contact</a>
-                </div>
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
         </div>
         <div class="footer-bottom">
@@ -296,5 +547,15 @@
 
     <!-- Script file -->
     <script src="script.js"></script>
+    
+    <!-- FAQ accordion functionality -->
+    <script>
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                faqItem.classList.toggle('active');
+            });
+        });
+    </script>
 </body>
 </html>

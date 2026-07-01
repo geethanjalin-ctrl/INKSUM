@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="INKSUM Insights. Industry-leading articles covering Web Design, Brand Strategy, SEO, Copywriting, and UI/UX.">
+    <title>Insights & Articles | INKSUM Creative Studio</title>
+    
+    <!-- Tab Icon (Monogram) -->
+    <link rel="icon" type="image/png" href="Monogram.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Custom Insights Page Styles -->
+    <style>
+        .insights-section {
+            padding: 90px 0;
+        }
+        
+        .category-filter-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 50px;
+            justify-content: center;
+        }
+        
+        .filter-pill {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            padding: 10px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .filter-pill:hover, .filter-pill.active {
+            color: var(--accent-gold);
+            border-color: var(--border-gold);
+            background: var(--accent-gold-light);
+        }
+        
+        .insights-grid-layout {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .insight-article-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition-smooth);
+        }
+        
+        .insight-article-card:hover {
+            border-color: var(--border-gold);
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .insight-meta {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-gold);
+            margin-bottom: 12px;
+            display: block;
+        }
+        
+        .insight-title {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+        }
+        
+        .insight-excerpt {
+            font-size: 13.5px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            margin-bottom: 24px;
+            flex-grow: 1;
+        }
+        
+        .insight-link {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-primary);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition-fast);
+        }
+        
+        .insight-link i {
+            font-size: 10px;
+            transition: transform 0.2s ease;
+        }
+        
+        .insight-article-card:hover .insight-link {
+            color: var(--accent-gold);
+        }
+        
+        .insight-article-card:hover .insight-link i {
+            transform: translateX(4px);
+        }
+        
+        @media (max-width: 991px) {
+            .insights-grid-layout {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .insights-grid-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+    <!-- Ambient background light effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="Monogram.png" alt="INKSUM Monogram" class="nav-logo-icon">
+                <span class="logo-text">INKSUM</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#hero" class="nav-link">Home</a>
+                <div class="nav-item has-dropdown">
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid">
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#blogs" class="nav-link">Insights</a>
+                <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-nav-cta">Let's Talk</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="child-hero">
+        <div class="container">
+            <div class="badge-container">
+                <span class="hero-badge">Expertise library</span>
+            </div>
+            <h1 class="child-hero-title gradient-text">INKSUM Insights</h1>
+            <p class="child-hero-desc">
+                Strategic viewpoints, engineering practices, and digital copywriting guidelines written to establish authority.
+            </p>
+        </div>
+    </section>
+
+    <!-- Insights Library Section -->
+    <section class="insights-section">
+        <div class="container">
+            <!-- Category Filters -->
+            <div class="category-filter-container reveal">
+                <button class="filter-pill active" onclick="filterCategory('all')">All Articles</button>
+                <button class="filter-pill" onclick="filterCategory('web-design')">Web Design</button>
+                <button class="filter-pill" onclick="filterCategory('brand-strategy')">Brand Strategy</button>
+                <button class="filter-pill" onclick="filterCategory('seo')">SEO</button>
+                <button class="filter-pill" onclick="filterCategory('content-writing')">Content Writing</button>
+                <button class="filter-pill" onclick="filterCategory('copywriting')">Copywriting</button>
+                <button class="filter-pill" onclick="filterCategory('ui-ux')">UI/UX</button>
+                <button class="filter-pill" onclick="filterCategory('business-growth')">Business Growth</button>
+                <button class="filter-pill" onclick="filterCategory('ai')">AI</button>
+            </div>
+            
+            <!-- Articles Grid -->
+            <div class="insights-grid-layout reveal">
+                <!-- Article 1 -->
+                <div class="insight-article-card" data-category="seo">
+                    <div>
+                        <span class="insight-meta">SEO • Case Study</span>
+                        <h3 class="insight-title">5 Key SEO Tactics That Boost Local Healthcare Platform Traffic</h3>
+                        <p class="insight-excerpt">Medical platforms require trust and precision. Discover how localized keyword mapping and informative patient resources drove regional clicks.</p>
+                    </div>
+                    <a href="case-study-clinilaunch.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Article 2 -->
+                <div class="insight-article-card" data-category="web-design">
+                    <div>
+                        <span class="insight-meta">Web Design • Code</span>
+                        <h3 class="insight-title">Why First Input Delay & Clean Code Make or Break Small Businesses</h3>
+                        <p class="insight-excerpt">A beautiful website is useless if clients click away before it loads. Understand the correlation between lightweight code and user retention.</p>
+                    </div>
+                    <a href="index.html#blogs" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Article 3 -->
+                <div class="insight-article-card" data-category="copywriting">
+                    <div>
+                        <span class="insight-meta">Copywriting • Case Study</span>
+                        <h3 class="insight-title">The Sacred Kanjeevaram: Deciphering the Weaves & Colors of South Indian Brides</h3>
+                        <p class="insight-excerpt">Exploring the bridal heritage and historical silk customs crafted for Kalyan Sutra, fusing SEO strategy with cultural storytelling.</p>
+                    </div>
+                    <a href="case-study-kalyan-sutra.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Article 4 -->
+                <div class="insight-article-card" data-category="brand-strategy">
+                    <div>
+                        <span class="insight-meta">Brand Strategy • Voice</span>
+                        <h3 class="insight-title">How Defining Your Tone of Voice Commands High-Value Client Retention</h3>
+                        <p class="insight-excerpt">A premium brand is defined by consistent messaging. Discover how laying clear tone guidelines qualifies incoming directory leads.</p>
+                    </div>
+                    <a href="brand-messaging.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Article 5 -->
+                <div class="insight-article-card" data-category="ui-ux">
+                    <div>
+                        <span class="insight-meta">UI/UX • Design</span>
+                        <h3 class="insight-title">The Symmetrical Rhythm: Designing Spacing Systems in Modern Interfaces</h3>
+                        <p class="insight-excerpt">Visual balance is achieved by mathematical symmetry. Learn our spacing systems (96px/64px) that align layouts comfortably.</p>
+                    </div>
+                    <a href="web-development.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Article 6 -->
+                <div class="insight-article-card" data-category="business-growth">
+                    <div>
+                        <span class="insight-meta">Business Growth • Strategy</span>
+                        <h3 class="insight-title">How Boutiques Command Premium Prices Over Generic Agency Models</h3>
+                        <p class="insight-excerpt">Boutique studios prioritize quality and custom engineering over volume. Discover why small businesses choose bespoke assets.</p>
+                    </div>
+                    <a href="index.html#about" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Article 7 (AI Category) -->
+                <div class="insight-article-card" data-category="ai">
+                    <div>
+                        <span class="insight-meta">AI • Content Writing</span>
+                        <h3 class="insight-title">The Fall of Bloated AI Drafts and the Rise of High-End Human Copywriting</h3>
+                        <p class="insight-excerpt">Generic AI drafts dilute search visibility. Explore why search engines penalize low-effort content and reward cultural authority.</p>
+                    </div>
+                    <a href="content-writing.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Form -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container">
+            <div class="contact-container reveal">
+                <div class="contact-info">
+                    <span class="section-subtitle">Let's Discuss Strategy</span>
+                    <h2 class="section-title">Ready to build your digital authority?</h2>
+                    <p class="contact-desc">
+                        Whether you are a growing entrepreneur, a boutique service agency, or a local directory, let us design, write, and engineer a high-performing digital asset for you.
+                    </p>
+                    <div class="contact-direct">
+                        <a href="mailto:hello@inksum.com" class="direct-link"><i class="fa-regular fa-envelope"></i> hello@inksum.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="What are your goals? Let's discuss strategy, design, or copywriting..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success-msg" id="successMsg">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! We will get back to you shortly.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container footer-flex-layout">
+            <div class="footer-brand">
+                <a href="index.html#hero" class="footer-logo">
+                    <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 INKSUM. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+    
+    <!-- Category Filter Script -->
+    <script>
+        function filterCategory(category) {
+            // Update active pill
+            var pills = document.getElementsByClassName("filter-pill");
+            for (var i = 0; i < pills.length; i++) {
+                pills[i].classList.remove("active");
+            }
+            event.currentTarget.classList.add("active");
+            
+            // Filter cards
+            var cards = document.getElementsByClassName("insight-article-card");
+            for (var j = 0; j < cards.length; j++) {
+                var cardCat = cards[j].getAttribute("data-category");
+                if (category === "all" || cardCat === category || (category === "brand-strategy" && cardCat === "brand-strategy") || (category === "web-design" && cardCat === "web-design") || (category === "ui-ux" && cardCat === "ui-ux") || (category === "business-growth" && cardCat === "business-growth")) {
+                    cards[j].style.display = "flex";
+                } else {
+                    cards[j].style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+</html>

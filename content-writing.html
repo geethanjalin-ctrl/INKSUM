@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Copywriting & Content Writing by INKSUM. High-impact website copy, SEO blogs, About Us profiles, and ad scripts that engage.">
-    <title>Website Copywriting & Content | INKSUM</title>
+    <meta name="description" content="Copywriting & Content Writing services by INKSUM. Strategic storytelling that connects and drives conversions.">
+    <title>Copywriting & Content | INKSUM Creative Studio</title>
     
     <!-- Tab Icon (Monogram) -->
     <link rel="icon" type="image/png" href="Monogram.png">
@@ -12,13 +12,201 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Custom Content Writing Page Styles -->
+    <style>
+        .service-detail-section {
+            padding: 90px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .overview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        /* Sidebar/Tab layout for Copywriting sub-features */
+        .content-showcase-container {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 50px;
+            margin-top: 50px;
+        }
+        
+        .content-sidebar {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+        
+        .content-sidebar-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            border-left: 2px solid var(--border-light);
+            padding-left: 0;
+        }
+        
+        .sidebar-btn {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-family: var(--font-heading);
+            font-size: 14px;
+            font-weight: 600;
+            text-align: left;
+            padding: 10px 20px;
+            cursor: pointer;
+            width: 100%;
+            border-left: 2px solid transparent;
+            margin-left: -2px;
+            transition: all 0.3s ease;
+        }
+        
+        .sidebar-btn:hover {
+            color: var(--text-primary);
+        }
+        
+        .sidebar-btn.active {
+            color: var(--accent-gold);
+            border-left-color: var(--accent-gold);
+            background: rgba(223, 186, 107, 0.02);
+        }
+        
+        .content-display-pane {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 50px;
+            animation: fadeIn 0.4s ease forwards;
+        }
+        
+        .pane-section {
+            margin-bottom: 30px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .pane-section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .pane-section h4 {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent-gold);
+            margin-bottom: 8px;
+        }
+        
+        .pane-section p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+        
+        .preview-box {
+            background: rgba(0,0,0,0.2);
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            padding: 24px;
+            font-family: var(--font-heading);
+            font-size: 14px;
+            color: var(--text-primary);
+            line-height: 1.7;
+            position: relative;
+        }
+        
+        .preview-box-title {
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            background: var(--bg-surface-elevated);
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 1px solid var(--border-light);
+            color: var(--text-muted);
+        }
+        
+        .pane-tag-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .pane-tag {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border-light);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        @media (max-width: 991px) {
+            .overview-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .content-showcase-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .content-sidebar {
+                position: static;
+            }
+            .content-sidebar-menu {
+                flex-direction: row;
+                flex-wrap: wrap;
+                border-left: none;
+                border-bottom: 1px solid var(--border-light);
+                padding-bottom: 10px;
+            }
+            .sidebar-btn {
+                border-left: none;
+                border-bottom: 2px solid transparent;
+                margin-left: 0;
+                margin-bottom: -12px;
+                padding: 10px 15px;
+                width: auto;
+            }
+            .sidebar-btn.active {
+                border-bottom-color: var(--accent-gold);
+            }
+            .content-display-pane {
+                padding: 30px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .content-display-pane {
+                padding: 20px;
+            }
+            .preview-box {
+                padding: 16px;
+            }
+        }
+    </style>
 </head>
 <body>
     <div class="page-wrapper">
@@ -37,47 +225,39 @@
             </a>
             
             <nav class="nav-menu" id="navMenu">
-                <a href="index.html#about" class="nav-link">About</a>
+                <a href="index.html#hero" class="nav-link">Home</a>
                 <div class="nav-item has-dropdown">
-                    <a href="#" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
                     <div class="mega-menu">
                         <div class="mega-menu-grid">
-                            <div class="mega-column">
-                                <a href="web-development.html" class="mega-column-title">Website Design & Development</a>
-                                <p class="mega-column-desc">Speed-optimized layouts and custom digital code.</p>
-                                <ul class="mega-list">
-                                    <li><a href="web-development.html#business">Business Websites</a></li>
-                                    <li><a href="web-development.html#portfolio">Portfolio Websites</a></li>
-                                    <li><a href="web-development.html#landing">Landing Pages</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="content-writing.html" class="mega-column-title">Copywriting & Content</a>
-                                <p class="mega-column-desc">High-impact brand copy that sells and engages.</p>
-                                <ul class="mega-list">
-                                    <li><a href="content-writing.html#copy">Website Copy</a></li>
-                                    <li><a href="content-writing.html#about">About Us Pages</a></li>
-                                    <li><a href="content-writing.html#services">Service Pages</a></li>
-                                    <li><a href="content-writing.html#blogs">SEO Blogs</a></li>
-                                    <li><a href="content-writing.html#ads">Ad Scripts</a></li>
-                                </ul>
-                            </div>
-                            <div class="mega-column">
-                                <a href="brand-messaging.html" class="mega-column-title">Brand Messaging</a>
-                                <p class="mega-column-desc">Core strategies defining your brand's digital identity.</p>
-                                <ul class="mega-list">
-                                    <li><a href="brand-messaging.html#story">Brand Story</a></li>
-                                    <li><a href="brand-messaging.html#tagline">Tagline</a></li>
-                                    <li><a href="brand-messaging.html#mission">Mission & Vision</a></li>
-                                    <li><a href="brand-messaging.html#strategy">Content Strategy</a></li>
-                                </ul>
-                            </div>
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
                         </div>
                     </div>
                 </div>
-                <a href="index.html#portfolio" class="nav-link">Websites</a>
-                <a href="index.html#blogs" class="nav-link">Blogs</a>
-                <a href="index.html#testimonials" class="nav-link">Testimonials</a>
+                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="insights.html" class="nav-link">Insights</a>
                 <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
             </nav>
             
@@ -96,223 +276,390 @@
     <section class="child-hero">
         <div class="container">
             <div class="badge-container">
-                <span class="hero-badge">Service Spotlight</span>
+                <span class="hero-badge">Service offering</span>
             </div>
-            <h1 class="child-hero-title gradient-text">Website Copywriting & Content</h1>
+            <h1 class="child-hero-title gradient-text">Copywriting & Content</h1>
             <p class="child-hero-desc">
-                Writing conversion-focused brand narratives, high-ranking SEO blog posts, and copy assets designed to establish industry authority and move readers into action.
+                Crafting high-impact editorial narrative, persuasive website copy, and SEO authority articles that move users to action.
             </p>
         </div>
     </section>
 
-    <!-- Child Page Body Grid Section -->
-    <section class="child-content-section">
+    <!-- Overview Section -->
+    <section class="service-detail-section">
         <div class="container">
-            <div class="child-grid">
-                
-                <!-- Left Column Sticky Image Showcase -->
-                <div class="showcase-image-card reveal">
-                    <img src="copywriting_showcase.png" alt="Copywriting and Content Writing Showcase Image by INKSUM">
+            <div class="overview-grid">
+                <div class="reveal">
+                    <span class="cs-subtitle-label">Overview</span>
+                    <h2 class="cs-title-text" style="font-size: 36px;">Words are the Foundation of Digital Authority</h2>
+                    <p class="cs-body-text">
+                        A beautiful website layout is useless if the words fail to connect. In the high-end digital landscape, your brand voice needs to convey authority, trust, and premium value.
+                    </p>
+                    <p class="cs-body-text">
+                        We don't write generic marketing copy or compile AI drafts. We do the deep research: studying regional search intents, structuring logical layouts, and choosing vocabulary that resonates.
+                    </p>
                 </div>
-                
-                <!-- Right Column Sub-services Listing -->
-                <div class="sub-services-list">
-                    
-                    <!-- Sub service 1 -->
-                    <div class="sub-service-card reveal" id="copy">
-                        <div class="sub-service-header">
-                            <h3>Website Copy</h3>
-                            <i class="fa-solid fa-file-signature sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Your homepage is your introduction. We write conversion-optimized copy for landing pages and web homepages. Focusing on clean layouts and clear messaging, we frame your services to resolve your audience's core problems, driving them from content to click.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Value Proposition Layouts</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Conversion Rate Focused Copy</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Clear CTA Architecture</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> User Interface Sync Copy</li>
-                        </ul>
+                <div class="reveal">
+                    <div class="showcase-image-card" style="margin-top: 0;">
+                        <img src="copywriting_showcase.png" alt="Copywriting and Content writing by INKSUM">
                     </div>
-
-                    <!-- Sub service 2 -->
-                    <div class="sub-service-card reveal" id="about">
-                        <div class="sub-service-header">
-                            <h3>About Us Pages</h3>
-                            <i class="fa-solid fa-user-tag sub-service-icon"></i>
-                        </div>
-                        <p>
-                            People buy from people. We draft founder narratives and brand story sheets that explain who you are and why you care. We transform lists of qualifications into relatable brand storytelling that establishes immediate trust.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Founders Journey Outline</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Value Statement Framing</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Compelling Brand Voice</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Audience Alignment Angles</li>
-                        </ul>
-                    </div>
-
-                    <!-- Sub service 3 -->
-                    <div class="sub-service-card reveal" id="services">
-                        <div class="sub-service-header">
-                            <h3>Service Pages</h3>
-                            <i class="fa-solid fa-hand-holding-heart sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Clear descriptions translate to sales. We create detailed service descriptions that clearly showcase what you provide. We break down complex procedures into structured benefit-driven blocks that clarify values and explain deliverables.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Structured Offer Outlines</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Benefit-Led Explanations</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> FAQ Content Mapping</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Pricing and Package Copy</li>
-                        </ul>
-                    </div>
-
-                    <!-- Sub service 4 -->
-                    <div class="sub-service-card reveal" id="blogs">
-                        <div class="sub-service-header">
-                            <h3>SEO Blogs</h3>
-                            <i class="fa-solid fa-magnifying-glass-chart sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Organic traffic is the lifeblood of web growth. We write SEO blogs that rank. From spiritual wellness guides (like Kalyan Sutra) to healthcare platform resources (like Clinilaunch), we conduct search term matching to drive organic clicks.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Keyword Optimized Drafts</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Deep Industry Research</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Perfect Meta Tag Copy</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Engaging Headline Outlines</li>
-                        </ul>
-                    </div>
-
-                    <!-- Sub service 5 -->
-                    <div class="sub-service-card reveal" id="ads">
-                        <div class="sub-service-header">
-                            <h3>Ad Scripts</h3>
-                            <i class="fa-solid fa-bullhorn sub-service-icon"></i>
-                        </div>
-                        <p>
-                            Capture attention in under 3 seconds. We construct ad copy and social script blueprints optimized for modern visual ad networks. We outline scroll-stoppers and hooks that prompt clicks on Facebook, Instagram, or LinkedIn.
-                        </p>
-                        <ul class="sub-service-features">
-                            <li><i class="fa-solid fa-chevron-right"></i> Attention Grabber Hooks</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Short High-Impact Copy</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Clear Call to Actions</li>
-                            <li><i class="fa-solid fa-chevron-right"></i> Campaign Copy Angles</li>
-                        </ul>
-                    </div>
-
                 </div>
             </div>
-            
-            <!-- Direct Social Links Pill Grid -->
-            <div class="social-contact-wrapper reveal">
-                <h3 class="social-pills-title">Connect Directly Via Your Preferred Channel</h3>
-                <div class="social-pills-container">
-                    <a href="mailto:inksum.studio@gmail.com" class="social-pill-btn gmail">
-                        <i class="fa-solid fa-envelope"></i> Gmail
-                    </a>
-                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="social-pill-btn whatsapp">
-                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
-                    </a>
-                    <a href="https://instagram.com/inksum.studio" target="_blank" rel="noopener noreferrer" class="social-pill-btn instagram">
-                        <i class="fa-brands fa-instagram"></i> Instagram
-                    </a>
-                    <a href="https://linkedin.com/in/inksum-studio" target="_blank" rel="noopener noreferrer" class="social-pill-btn linkedin">
-                        <i class="fa-brands fa-linkedin-in"></i> LinkedIn
-                    </a>
-                </div>
-            </div>
-
         </div>
     </section>
 
-    <!-- Custom Contact Form Section -->
-    <section class="contact-section" id="contact">
-        <div class="container contact-container">
-            <div class="contact-info reveal">
-                <span class="section-subtitle">Get Content Support</span>
-                <h2 class="section-title">Ready to tell your brand story?</h2>
-                <p class="contact-description">
-                    Fill out the form with your writing goals, preferred tone, and target content channels. Let's draft copywriting that aligns with your brand voice and drives customer growth.
-                </p>
-                <div class="contact-details">
-                    <div class="contact-detail-item">
-                        <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <span>Email Us</span>
-                            <p>inksum.studio@gmail.com</p>
+    <!-- Interactive Interactive Pane Section -->
+    <section class="service-detail-section" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 30px auto;">
+                <span class="section-subtitle">What We Craft</span>
+                <h2 class="section-title" style="font-size: 32px;">Copywriting Scope</h2>
+                <p style="color: var(--text-muted); font-size: 14px;">Select a sub-service from the sidebar to inspect its purpose, process, and deliverables.</p>
+            </div>
+            
+            <div class="content-showcase-container reveal">
+                <!-- Sidebar Menu -->
+                <div class="content-sidebar">
+                    <div class="content-sidebar-menu">
+                        <button class="sidebar-btn active" onclick="switchPane(event, 'web-copy')">Website Copy</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'landing-copy')">Landing Page Copy</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'seo-blogs')">SEO Blog Writing</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'brand-story')">Brand Story</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'about-pages')">About Us Pages</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'service-pages')">Service Pages</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'social-content')">Social Media Copy</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'scripts')">Scripts (Ad/Video)</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'email-copy')">Email Copywriting</button>
+                        <button class="sidebar-btn" onclick="switchPane(event, 'products')">Product Profiles</button>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Web Copy -->
+                <div id="web-copy" class="content-display-pane active">
+                    <h3 class="cs-title-text">Website Copy</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Communicating value cleanly across primary website directories (Home, Offerings, Company profile).</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>We interview client stakes, draft layout scripts mapping user journeys, refine tone constraints, and align headers symmetrically.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Homepage Copy</span>
+                            <span class="pane-tag">Value Proposition</span>
+                            <span class="pane-tag">Navigation Text</span>
                         </div>
                     </div>
-                    <div class="contact-detail-item">
-                        <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
-                        <div>
-                            <span>WhatsApp Support</span>
-                            <p>+91 98765 43210</p>
+                    <div class="pane-section">
+                        <h4>Preview</h4>
+                        <div class="preview-box">
+                            <span class="preview-box-title">Homepage Header</span>
+                            "We don't just build websites or write content. We transform ideas into meaningful digital experiences. From Concept to Click."
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Landing Copy -->
+                <div id="landing-copy" class="content-display-pane">
+                    <h3 class="cs-title-text">Landing Page Copy</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Guiding a singular marketing promotion to conversions through laser-focused urgency triggers.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Analyzing customer pain points, creating hook headlines, layering benefits, and placing bold call-to-actions.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">A/B Headline Variations</span>
+                            <span class="pane-tag">Feature Benefit Blocks</span>
+                            <span class="pane-tag">CTA Button Copy</span>
+                        </div>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Preview</h4>
+                        <div class="preview-box">
+                            <span class="preview-box-title">Urgency Hook</span>
+                            "Stop losing leads to slow-loading sites. Upgrade to a lightweight custom storefront built for speed. Claim your free audit today."
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: SEO Blogs -->
+                <div id="seo-blogs" class="content-display-pane">
+                    <h3 class="cs-title-text">SEO Blog Writing</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Securing high-authority rankings on search engine maps by writing comprehensive articles answering reader intent.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Mapping keywords, researching cultural/medical data, writing structured headers, and optimizing internal links.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Target Keyword Research</span>
+                            <span class="pane-tag">Search Intent Maps</span>
+                            <span class="pane-tag">800-1500 Word Articles</span>
+                        </div>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Preview</h4>
+                        <div class="preview-box">
+                            <span class="preview-box-title">SEO Article Excerpt</span>
+                            "The story of the Kanjeevaram begins in Kanchipuram... Unlike ordinary silks, a genuine Kanjeevaram uses pure mulberry silk and golden zari."
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Brand Story -->
+                <div id="brand-story" class="content-display-pane">
+                    <h3 class="cs-title-text">Brand Story</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Forging emotional connections with customers through custom brand narratives and mission statements.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Interviewing founders, exploring heritage customs, establishing brand tone guidelines, and refining story flow.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Company Narrative</span>
+                            <span class="pane-tag">Mission & Vision Statements</span>
+                            <span class="pane-tag">Brand Philosophy Deck</span>
+                        </div>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Preview</h4>
+                        <div class="preview-box">
+                            <span class="preview-box-title">Brand Narrative Hook</span>
+                            "Born at the intersection of heritage textiles and modern search technology, Kalyan Sutra is a sanctuary of sacred, spiritual unions."
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: About Pages -->
+                <div id="about-pages" class="content-display-pane">
+                    <h3 class="cs-title-text">About Us Pages</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Building company credibility by presenting historical team milestones and values transparently.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Highlighting core leadership, outlining agency heritage, and matching business timelines with reader trust goals.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Founder Biographies</span>
+                            <span class="pane-tag">Company Milestones</span>
+                            <span class="pane-tag">Core Value Statements</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Service Pages -->
+                <div id="service-pages" class="content-display-pane">
+                    <h3 class="cs-title-text">Service Pages</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Providing clear, detailed breakdowns of custom service offerings to qualify incoming leads.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Outlining features systematically, detailing FAQ points, and organizing package deliverables logically.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Deliverables Listing</span>
+                            <span class="pane-tag">Accordion FAQ copy</span>
+                            <span class="pane-tag">Pricing / Package breakdowns</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Social Content -->
+                <div id="social-content" class="content-display-pane">
+                    <h3 class="cs-title-text">Social Media Copy</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Engaging professional networks and social communities (Instagram, LinkedIn) with compact, scroll-stopping scripts.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Summarizing long-form articles into swipeable carousels and professional thought-leadership outlines.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Instagram Carousel Guides</span>
+                            <span class="pane-tag">LinkedIn Articles</span>
+                            <span class="pane-tag">Twitter Thread Scripts</span>
+                        </div>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Preview</h4>
+                        <div class="preview-box">
+                            <span class="preview-box-title">LinkedIn Hook</span>
+                            "A beautiful website layout is useless if it blocks browser threads. Here are 3 vanilla code optimizations that saved our client's bounce rate..."
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Scripts -->
+                <div id="scripts" class="content-display-pane">
+                    <h3 class="cs-title-text">Scripts (Ad & YouTube)</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Structuring commercial narratives for video promotional ads and educational channel scripts.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Creating visual cues, mapping dialogue beats, writing screenplay-style layouts, and timing call-to-actions.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">30/60s Ad Scripts</span>
+                            <span class="pane-tag">YouTube Tutorial Scripts</span>
+                            <span class="pane-tag">Visual Storyboard Prompts</span>
+                        </div>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Preview</h4>
+                        <div class="preview-box">
+                            <span class="preview-box-title">Ad Screenplay</span>
+                            "[VISUAL: Bride adjusts her temple gold jewelry. CAMERA zooms onto Kanjeevaram saree.]<br>NARRATOR (V.O.): In a world of fleeting moments, some traditions endure. Discover the legacy of bridal silks."
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Email Copy -->
+                <div id="email-copy" class="content-display-pane">
+                    <h3 class="cs-title-text">Email Copywriting</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Nurturing sign-ups and leads directly inside their personal inbox through custom campaigns.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Structuring hooks, formatting bullet structures for readability, writing subject-line variations, and timing call-to-actions.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">Onboarding Sequences</span>
+                            <span class="pane-tag">Monthly Newsletters</span>
+                            <span class="pane-tag">Lead Magnet Campaigns</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Pane Content: Products -->
+                <div id="products" class="content-display-pane">
+                    <h3 class="cs-title-text">Product Descriptions</h3>
+                    <div class="pane-section">
+                        <h4>Purpose</h4>
+                        <p>Detailing catalogue products to convey premium manufacturing details, ingredients, and specs.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Process</h4>
+                        <p>Analyzing product builds, highlighting target specs, and writing compelling benefits summaries.</p>
+                    </div>
+                    <div class="pane-section">
+                        <h4>Deliverables</h4>
+                        <div class="pane-tag-container">
+                            <span class="pane-tag">E-commerce Spec sheets</span>
+                            <span class="pane-tag">SEO Meta Titles</span>
+                            <span class="pane-tag">Premium Packaging Copy</span>
                         </div>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="contact-form-wrapper reveal">
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <label for="name" class="form-label">Full Name</label>
-                        <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+    <!-- Call to Action Form -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container">
+            <div class="contact-container reveal">
+                <div class="contact-info">
+                    <span class="section-subtitle">Start Your Content Project</span>
+                    <h2 class="section-title">Ready for premium copywriting?</h2>
+                    <p class="contact-desc">
+                        Fill out the form with your brand details, content needs, and publishing schedules. Let's draft an authority narrative that connects.
+                    </p>
+                    <div class="contact-direct">
+                        <a href="mailto:hello@inksum.com" class="direct-link"><i class="fa-regular fa-envelope"></i> hello@inksum.com</a>
                     </div>
-                    <div class="form-group">
-                        <label for="email" class="form-label">Email Address</label>
-                        <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="writing-type" class="form-label">Content Service Needed</label>
-                        <select id="writing-type" class="form-input" required>
-                            <option value="copy" selected>Website Copy</option>
-                            <option value="about">About Us / Founder Story</option>
-                            <option value="blogs">SEO Blogs & Articles</option>
-                            <option value="ads">Ad Scripts & Copy</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message" class="form-label">Describe Your Copywriting Project</label>
-                        <textarea id="message" class="form-input form-textarea" placeholder="Tell us about your brand, what you do, who your target audience is, and any word count requirements..." required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-submit">
-                        Submit Content Request <i class="fa-solid fa-paper-plane"></i>
-                    </button>
-                    <div class="form-success-msg" id="successMsg">
-                        <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been sent. We'll be in touch soon.
-                    </div>
-                </form>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="content-type" class="form-label">Content Support Type</label>
+                            <select id="content-type" class="form-input" required>
+                                <option value="seo-blogs" selected>SEO Blogs & Articles</option>
+                                <option value="web-copy">Website Copywriting</option>
+                                <option value="brand-story">Brand Story & Mission</option>
+                                <option value="ad-scripts">Ad Scripts & Promos</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="Include details like your business sector, keyword goals, and frequency of content requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Submit Content Request <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success-msg" id="successMsg">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been sent. We'll be in touch soon.
+                        </div>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-container">
+        <div class="container footer-container footer-flex-layout">
             <div class="footer-brand">
-                <a href="index.html" class="footer-logo">
+                <a href="index.html#hero" class="footer-logo">
                     <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
-                    <span>INKSUM</span>
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
                 </a>
-                <p class="footer-tagline">From content to click.</p>
             </div>
             
-            <div class="footer-links">
-                <div class="footer-link-group">
-                    <h4>Navigate</h4>
-                    <a href="index.html#about">About</a>
-                    <a href="index.html#services">Services</a>
-                    <a href="index.html#portfolio">Websites</a>
-                </div>
-                <div class="footer-link-group">
-                    <h4>Portfolio</h4>
-                    <a href="index.html#blogs">Blogs</a>
-                    <a href="index.html#testimonials">Clients</a>
-                    <a href="#contact">Contact</a>
-                </div>
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
             </div>
         </div>
         <div class="footer-bottom">
@@ -330,5 +677,27 @@
 
     <!-- Script file -->
     <script src="script.js"></script>
+    
+    <!-- Pane switching functionality -->
+    <script>
+        function switchPane(evt, tabId) {
+            var i, panecontent, sidebarlinks;
+            panecontent = document.getElementsByClassName("content-display-pane");
+            for (i = 0; i < panecontent.length; i++) {
+                panecontent[i].classList.remove("active");
+                panecontent[i].style.display = "none";
+            }
+            sidebarlinks = document.getElementsByClassName("sidebar-btn");
+            for (i = 0; i < sidebarlinks.length; i++) {
+                sidebarlinks[i].classList.remove("active");
+            }
+            document.getElementById(tabId).style.display = "block";
+            // Wait a tick for display to register before adding active for fade transition
+            setTimeout(() => {
+                document.getElementById(tabId).classList.add("active");
+            }, 10);
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
 </body>
 </html>
