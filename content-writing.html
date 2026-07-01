@@ -23,7 +23,7 @@
     <!-- Custom Content Writing Page Styles -->
     <style>
         .service-detail-section {
-            padding: 90px 0;
+            padding: 80px 0;
             border-bottom: 1px solid var(--border-light);
         }
         
@@ -83,16 +83,25 @@
         }
         
         .content-display-pane {
+            display: none;
             background: var(--bg-surface);
             border: 1px solid var(--border-light);
             border-radius: 16px;
-            padding: 50px;
+            padding: 60px;
             animation: fadeIn 0.4s ease forwards;
         }
         
+        .content-display-pane.active {
+            display: block;
+        }
+        
+        .content-display-pane h3.cs-title-text {
+            margin-bottom: 24px;
+        }
+        
         .pane-section {
-            margin-bottom: 30px;
-            padding-bottom: 24px;
+            margin-bottom: 20px;
+            padding-bottom: 16px;
             border-bottom: 1px solid var(--border-light);
         }
         
@@ -107,7 +116,7 @@
             text-transform: uppercase;
             letter-spacing: 1.5px;
             color: var(--accent-gold);
-            margin-bottom: 8px;
+            margin-bottom: 18px;
         }
         
         .pane-section p {
@@ -146,7 +155,7 @@
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-            margin-top: 10px;
+            margin-top: 0;
         }
         
         .pane-tag {
