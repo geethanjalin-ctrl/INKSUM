@@ -58,6 +58,42 @@
             gap: 30px;
         }
         
+        .insight-article-card.featured {
+            grid-column: span 3;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(223, 186, 107, 0.04) 0%, rgba(8, 10, 15, 0.6) 100%);
+            border: 1px solid var(--border-gold);
+        }
+        
+        .insight-article-card.featured .featured-image-container {
+            width: 100%;
+            height: 100%;
+            min-height: 240px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+        }
+        
+        .insight-article-card.featured .featured-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .insight-article-card.featured .insight-title {
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+        
+        .insight-article-card.featured .insight-excerpt {
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        
         .insight-article-card {
             background: var(--bg-surface);
             border: 1px solid var(--border-light);
@@ -91,6 +127,16 @@
             line-height: 1.4;
             color: var(--text-primary);
             margin-bottom: 16px;
+        }
+        
+        .insight-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+        
+        .insight-title a:hover {
+            color: var(--accent-gold);
         }
         
         .insight-excerpt {
@@ -128,11 +174,23 @@
             .insights-grid-layout {
                 grid-template-columns: repeat(2, 1fr);
             }
+            .insight-article-card.featured {
+                grid-column: span 2;
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            .insight-article-card.featured .featured-image-container {
+                min-height: 200px;
+                order: -1; /* Display image above text on smaller screens */
+            }
         }
         
         @media (max-width: 768px) {
             .insights-grid-layout {
                 grid-template-columns: 1fr;
+            }
+            .insight-article-card.featured {
+                grid-column: span 1;
             }
         }
     </style>
@@ -183,10 +241,10 @@
                         </div>
                     </div>
                 </div>
-                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="portfolio.html" class="nav-link">Case Studies</a>
                 <a href="index.html#process" class="nav-link">Process</a>
                 <a href="index.html#about" class="nav-link">About</a>
-                <a href="index.html#blogs" class="nav-link">Insights</a>
+                <a href="insights.html" class="nav-link active">Insights</a>
                 <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
             </nav>
             
@@ -217,89 +275,109 @@
     <!-- Insights Library Section -->
     <section class="insights-section">
         <div class="container">
-            <!-- Category Filters -->
-            <div class="category-filter-container reveal">
-                <button class="filter-pill active" onclick="filterCategory('all')">All Articles</button>
-                <button class="filter-pill" onclick="filterCategory('web-design')">Web Design</button>
-                <button class="filter-pill" onclick="filterCategory('brand-strategy')">Brand Strategy</button>
-                <button class="filter-pill" onclick="filterCategory('seo')">SEO</button>
-                <button class="filter-pill" onclick="filterCategory('content-writing')">Content Writing</button>
-                <button class="filter-pill" onclick="filterCategory('copywriting')">Copywriting</button>
-                <button class="filter-pill" onclick="filterCategory('ui-ux')">UI/UX</button>
-                <button class="filter-pill" onclick="filterCategory('business-growth')">Business Growth</button>
-                <button class="filter-pill" onclick="filterCategory('ai')">AI</button>
-            </div>
-            
             <!-- Articles Grid -->
             <div class="insights-grid-layout reveal">
-                <!-- Article 1 -->
-                <div class="insight-article-card" data-category="seo">
+                <!-- Article 1 (Featured) -->
+                <div class="insight-article-card featured">
                     <div>
-                        <span class="insight-meta">SEO • Case Study</span>
-                        <h3 class="insight-title">5 Key SEO Tactics That Boost Local Healthcare Platform Traffic</h3>
-                        <p class="insight-excerpt">Medical platforms require trust and precision. Discover how localized keyword mapping and informative patient resources drove regional clicks.</p>
+                        <span class="insight-meta">Brand Voice Strategy</span>
+                        <h3 class="insight-title"><a href="brand-voice-tone-of-voice-client-retention.html">How Defining Your Tone of Voice Commands High-Value Client Retention</a></h3>
+                        <p class="insight-excerpt">A consistent brand voice builds recognition, strengthens trust, and attracts the right clients. Discover how defining your tone of voice creates lasting customer relationships and a memorable brand experience.</p>
+                        <a href="brand-voice-tone-of-voice-client-retention.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
-                    <a href="case-study-clinilaunch.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <div class="featured-image-container">
+                        <img src="brand_voice_featured.png" alt="Brand voice strategy helping businesses build trust and retain high-value clients through consistent messaging." loading="lazy">
+                    </div>
                 </div>
                 
                 <!-- Article 2 -->
-                <div class="insight-article-card" data-category="web-design">
+                <div class="insight-article-card">
                     <div>
-                        <span class="insight-meta">Web Design • Code</span>
-                        <h3 class="insight-title">Why First Input Delay & Clean Code Make or Break Small Businesses</h3>
-                        <p class="insight-excerpt">A beautiful website is useless if clients click away before it loads. Understand the correlation between lightweight code and user retention.</p>
+                        <span class="insight-meta">SEO Writing</span>
+                        <h3 class="insight-title"><a href="5-key-seo-tactics-local-healthcare-platform-traffic.html">5 Key SEO Tactics That Boost Local Healthcare Platform Traffic</a></h3>
+                        <p class="insight-excerpt">Medical platforms require trust and precision. Discover how localized keyword mapping and informative patient resources drove regional clicks.</p>
                     </div>
-                    <a href="index.html#blogs" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="5-key-seo-tactics-local-healthcare-platform-traffic.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 
                 <!-- Article 3 -->
-                <div class="insight-article-card" data-category="copywriting">
+                <div class="insight-article-card">
                     <div>
-                        <span class="insight-meta">Copywriting • Case Study</span>
-                        <h3 class="insight-title">The Sacred Kanjeevaram: Deciphering the Weaves & Colors of South Indian Brides</h3>
-                        <p class="insight-excerpt">Exploring the bridal heritage and historical silk customs crafted for Kalyan Sutra, fusing SEO strategy with cultural storytelling.</p>
+                        <span class="insight-meta">Website Development</span>
+                        <h3 class="insight-title"><a href="why-first-input-delay-clean-code-small-businesses.html">Why First Input Delay & Clean Code Make or Break Small Businesses</a></h3>
+                        <p class="insight-excerpt">A beautiful website is useless if clients click away before it loads. Understand the correlation between lightweight code and user retention.</p>
                     </div>
-                    <a href="case-study-kalyan-sutra.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="why-first-input-delay-clean-code-small-businesses.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 
                 <!-- Article 4 -->
-                <div class="insight-article-card" data-category="brand-strategy">
+                <div class="insight-article-card">
                     <div>
-                        <span class="insight-meta">Brand Strategy • Voice</span>
-                        <h3 class="insight-title">How Defining Your Tone of Voice Commands High-Value Client Retention</h3>
-                        <p class="insight-excerpt">A premium brand is defined by consistent messaging. Discover how laying clear tone guidelines qualifies incoming directory leads.</p>
+                        <span class="insight-meta">Content Writing</span>
+                        <h3 class="insight-title"><a href="client-blog-kanjeevaram.html">The Sacred Kanjeevaram: Deciphering the Weaves & Colors of South Indian Brides</a></h3>
+                        <p class="insight-excerpt">Exploring the bridal heritage and historical silk customs crafted for Kalyan Sutra, fusing SEO strategy with cultural storytelling.</p>
                     </div>
-                    <a href="brand-messaging.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="client-blog-kanjeevaram.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 
                 <!-- Article 5 -->
-                <div class="insight-article-card" data-category="ui-ux">
+                <div class="insight-article-card">
                     <div>
-                        <span class="insight-meta">UI/UX • Design</span>
-                        <h3 class="insight-title">The Symmetrical Rhythm: Designing Spacing Systems in Modern Interfaces</h3>
+                        <span class="insight-meta">Website Development</span>
+                        <h3 class="insight-title"><a href="symmetrical-rhythm-spacing-systems-modern-interfaces.html">The Symmetrical Rhythm: Designing Spacing Systems in Modern Interfaces</a></h3>
                         <p class="insight-excerpt">Visual balance is achieved by mathematical symmetry. Learn our spacing systems (96px/64px) that align layouts comfortably.</p>
                     </div>
-                    <a href="web-development.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="symmetrical-rhythm-spacing-systems-modern-interfaces.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 
                 <!-- Article 6 -->
-                <div class="insight-article-card" data-category="business-growth">
+                <div class="insight-article-card">
                     <div>
-                        <span class="insight-meta">Business Growth • Strategy</span>
-                        <h3 class="insight-title">How Boutiques Command Premium Prices Over Generic Agency Models</h3>
+                        <span class="insight-meta">Website Development</span>
+                        <h3 class="insight-title"><a href="boutique-creative-studios-vs-generic-agencies.html">Why Boutique Creative Studios Command Premium Pricing Over Generic Agencies</a></h3>
                         <p class="insight-excerpt">Boutique studios prioritize quality and custom engineering over volume. Discover why small businesses choose bespoke assets.</p>
                     </div>
-                    <a href="index.html#about" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="boutique-creative-studios-vs-generic-agencies.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
                 
-                <!-- Article 7 (AI Category) -->
-                <div class="insight-article-card" data-category="ai">
+                <!-- Article 7 -->
+                <div class="insight-article-card">
                     <div>
-                        <span class="insight-meta">AI • Content Writing</span>
-                        <h3 class="insight-title">The Fall of Bloated AI Drafts and the Rise of High-End Human Copywriting</h3>
+                        <span class="insight-meta">AI</span>
+                        <h3 class="insight-title"><a href="insights-article.html?article=human-copywriting">The Fall of Bloated AI Drafts and the Rise of High-End Human Copywriting</a></h3>
                         <p class="insight-excerpt">Generic AI drafts dilute search visibility. Explore why search engines penalize low-effort content and reward cultural authority.</p>
                     </div>
-                    <a href="content-writing.html" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="insights-article.html?article=human-copywriting" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Article 8 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">AI</span>
+                        <h3 class="insight-title"><a href="insights-article.html?article=sge-landscape">Generative Search & Brand Authority: How SGE Alters the Copywriting Landscape</a></h3>
+                        <p class="insight-excerpt">Google's Search Generative Experience is changing how readers find information. Learn how to write content that AI systems recommend.</p>
+                    </div>
+                    <a href="insights-article.html?article=sge-landscape" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Article 9 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">Website Development</span>
+                        <h3 class="insight-title"><a href="insights-article.html?article=core-web-vitals">The Core Web Vitals Checklist: Engineering High-Performance Brand Assets</a></h3>
+                        <p class="insight-excerpt">Fast loading speeds directly correlate with customer trust. Explore our standard development stack optimized for lightning load times.</p>
+                    </div>
+                    <a href="insights-article.html?article=core-web-vitals" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Article 10 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">SEO Writing</span>
+                        <h3 class="insight-title"><a href="insights-article.html?article=semantic-seo">Semantic SEO: Moving Beyond Keyword Stuffing to Real Brand Authority</a></h3>
+                        <p class="insight-excerpt">Modern search engines evaluate topical depth rather than repetitive words. Learn how to structure resource libraries that rank naturally.</p>
+                    </div>
+                    <a href="insights-article.html?article=semantic-seo" class="insight-link">Read Article <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
@@ -385,27 +463,6 @@
     <!-- Script file -->
     <script src="script.js"></script>
     
-    <!-- Category Filter Script -->
-    <script>
-        function filterCategory(category) {
-            // Update active pill
-            var pills = document.getElementsByClassName("filter-pill");
-            for (var i = 0; i < pills.length; i++) {
-                pills[i].classList.remove("active");
-            }
-            event.currentTarget.classList.add("active");
-            
-            // Filter cards
-            var cards = document.getElementsByClassName("insight-article-card");
-            for (var j = 0; j < cards.length; j++) {
-                var cardCat = cards[j].getAttribute("data-category");
-                if (category === "all" || cardCat === category || (category === "brand-strategy" && cardCat === "brand-strategy") || (category === "web-design" && cardCat === "web-design") || (category === "ui-ux" && cardCat === "ui-ux") || (category === "business-growth" && cardCat === "business-growth")) {
-                    cards[j].style.display = "flex";
-                } else {
-                    cards[j].style.display = "none";
-                }
-            }
-        }
-    </script>
+
 </body>
 </html>

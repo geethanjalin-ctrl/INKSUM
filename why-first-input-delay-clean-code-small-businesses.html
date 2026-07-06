@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why First Input Delay & Clean Code Make or Break Small Businesses | INKSUM</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Learn why clean code, fast website performance, and responsive user interactions help small businesses improve SEO, build trust, and increase conversions.">
+    <meta name="keywords" content="Website Performance, First Input Delay, Clean Code, Website Development, Website Speed, Core Web Vitals, Technical SEO, Responsive Websites, Web Performance, Small Business Websites, User Experience">
+    <meta name="author" content="INKSUM Creative Studio">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Why First Input Delay & Clean Code Make or Break Small Businesses">
+    <meta property="og:description" content="Learn why lightweight development, clean code, and responsive interactions improve SEO, user experience, and business growth.">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="clean_code_featured.png">
+    <meta property="og:url" content="https://inksum.com/why-first-input-delay-clean-code-small-businesses.html">
+    <meta property="og:site_name" content="INKSUM">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Why First Input Delay & Clean Code Make or Break Small Businesses">
+    <meta name="twitter:description" content="Discover how fast websites create better experiences, stronger trust, and higher conversions.">
+    <meta name="twitter:image" content="clean_code_featured.png">
+    
+    <!-- Tab Icon (Monogram) -->
+    <link rel="icon" type="image/png" href="Monogram.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Global Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Specific styling for article layouts (cloned from Tone of Voice blog) -->
+    <style>
+        .article-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 20px 20px 20px;
+        }
+        
+        .portfolio-banner {
+            background: rgba(223, 186, 107, 0.04);
+            border: 1px solid var(--border-gold);
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 50px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .portfolio-banner-icon {
+            font-size: 32px;
+            color: var(--accent-gold);
+            flex-shrink: 0;
+        }
+        
+        .portfolio-banner h4 {
+            font-size: 16px;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .portfolio-banner p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+        
+        .article-body {
+            font-size: 17px;
+            line-height: 1.85;
+            color: #d1d5db;
+        }
+        
+        .article-body p {
+            margin-bottom: 28px;
+        }
+        
+        .article-body h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-top: 50px;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+        
+        .insight-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+        
+        .insight-title a:hover {
+            color: var(--accent-gold);
+        }
+        
+        .article-pullquote {
+            border-left: 3px solid var(--accent-gold);
+            padding-left: 24px;
+            margin: 40px 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 22px;
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+        
+        .dropcap {
+            float: left;
+            font-size: 64px;
+            line-height: 48px;
+            font-weight: 800;
+            margin-right: 12px;
+            margin-top: 4px;
+            color: var(--accent-gold);
+            font-family: var(--font-heading);
+        }
+        
+        .article-meta {
+            display: flex;
+            gap: 24px;
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 20px;
+        }
+        
+        .article-meta strong {
+            color: var(--text-secondary);
+        }
+        
+        .article-body ul {
+            margin-bottom: 28px;
+            padding-left: 20px;
+        }
+        
+        .article-body li {
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+        
+        @media (max-width: 480px) {
+            .portfolio-banner {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+                padding: 20px;
+            }
+            
+            .article-body {
+                font-size: 15px;
+                line-height: 1.7;
+            }
+            
+            .article-body h2 {
+                font-size: 22px;
+                margin-top: 35px;
+            }
+            
+            .article-pullquote {
+                font-size: 18px;
+                padding-left: 16px;
+                margin: 30px 0;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 8px;
+                margin-bottom: 30px;
+            }
+        }
+    </style>
+    
+    <!-- Schema Markup JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://inksum.com/why-first-input-delay-clean-code-small-businesses.html#blogposting",
+          "mainEntityOfPage": "https://inksum.com/why-first-input-delay-clean-code-small-businesses.html",
+          "headline": "Why First Input Delay & Clean Code Make or Break Small Businesses",
+          "description": "Learn why clean code, fast website performance, and responsive user interactions help small businesses improve SEO, build trust, and increase conversions.",
+          "datePublished": "2026-07-03T15:00:00+05:30",
+          "dateModified": "2026-07-03T15:00:00+05:30",
+          "author": {
+            "@type": "Organization",
+            "name": "INKSUM Creative Studio",
+            "url": "https://inksum.com"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "INKSUM",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://inksum.com/Monogram.png"
+            }
+          },
+          "image": "https://inksum.com/clean_code_featured.png",
+          "timeRequired": "PT6M",
+          "keywords": "Website Performance, First Input Delay, Clean Code, Website Development, Website Speed, Core Web Vitals, Technical SEO, Responsive Websites, Web Performance, Small Business Websites, User Experience"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://inksum.com/#organization",
+          "name": "INKSUM",
+          "url": "https://inksum.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://inksum.com/Monogram.png"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://inksum.com/#website",
+          "url": "https://inksum.com",
+          "name": "INKSUM",
+          "publisher": {
+            "@id": "https://inksum.com/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://inksum.com/why-first-input-delay-clean-code-small-businesses.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://inksum.com/index.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Insights",
+              "item": "https://inksum.com/insights.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Website Development",
+              "item": "https://inksum.com/insights.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Why First Input Delay & Clean Code Make or Break Small Businesses",
+              "item": "https://inksum.com/why-first-input-delay-clean-code-small-businesses.html"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <div class="page-wrapper">
+
+    <!-- Ambient background light effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="Monogram.png" alt="INKSUM Monogram" class="nav-logo-icon">
+                <span class="logo-text">INKSUM</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#hero" class="nav-link">Home</a>
+                <div class="nav-item has-dropdown">
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid">
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="portfolio.html" class="nav-link">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="insights.html" class="nav-link">Insights</a>
+                <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-nav-cta">Let's Talk</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Child Page Hero Section -->
+    <section class="child-hero">
+        <div class="container">
+            <div class="badge-container">
+                <span class="hero-badge">Website Development</span>
+            </div>
+            <h1 class="child-hero-title gradient-text" style="font-size: 42px; line-height: 1.2; max-width: 900px; margin: 20px auto;">
+                Why First Input Delay & Clean Code Make or Break Small Businesses
+            </h1>
+            <p class="child-hero-desc" style="font-size: 16px; max-width: 650px;">
+                A beautiful website is useless if clients click away before it loads. Discover how clean code, fast interactions, and optimized performance improve trust, SEO, and long-term business growth.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="child-content-section" style="padding-top: 0; padding-bottom: 0;">
+        <div class="article-container">
+            
+            <!-- Article Meta details -->
+            <div class="article-meta reveal">
+                <span>Written by: <strong>INKSUM Creative Studio</strong></span>
+                <span>Published: <strong>July 3, 2026</strong></span>
+                <span>Read Time: <strong>6 Min Read</strong></span>
+            </div>
+
+            <!-- Featured Blog Image -->
+            <div class="article-hero-image-wrapper reveal" style="margin-bottom: 45px; border-radius: 12px; overflow: hidden; border: 1px solid var(--glass-border);">
+                <img src="clean_code_featured.png" alt="Website performance dashboard illustrating clean code, speed optimization, and responsive web development." style="width: 100%; height: auto; display: block;" loading="lazy">
+            </div>
+
+            <!-- Article Body Text -->
+            <div class="article-body reveal">
+                <p>
+                    <span class="dropcap">A</span> beautiful website means nothing if it doesn't respond.
+                </p>
+                
+                <p>
+                    For many small businesses, a website is more than just an online presence—it's the first conversation with a potential customer. Within seconds of landing on your homepage, visitors begin forming opinions about your business. They notice how quickly pages load, how smoothly buttons respond, and how easy it feels to navigate. Those tiny interactions often determine whether someone stays or leaves.
+                </p>
+                <p>
+                    While design usually gets the spotlight, performance is what quietly shapes every user experience. A stunning interface cannot compensate for a sluggish website that delays every interaction. If a visitor clicks "Start Your Project" and nothing happens for a few moments, confidence begins to disappear.
+                </p>
+                
+                <blockquote class="article-pullquote">
+                    "People don't measure website speed with a stopwatch—they measure it with patience."
+                </blockquote>
+                
+                <p>
+                    The faster your website responds, the more trustworthy your business appears.
+                </p>
+                
+                <h2>Understanding First Input Delay</h2>
+                <p>
+                    First Input Delay (FID) measures how quickly a website responds when a visitor first interacts with it. Whether someone clicks a navigation link, opens a menu, or submits a contact form, users expect an immediate response. Even a small delay creates uncertainty, making visitors wonder whether the website is broken or simply slow.
+                </p>
+                <p>
+                    Although Google's Core Web Vitals have evolved, responsive interactions remain one of the strongest indicators of a high-quality website. A responsive experience encourages visitors to continue exploring, while delayed interactions often lead to frustration and abandonment.
+                </p>
+                <p>
+                    For small businesses, every interaction matters because every visitor could become a customer.
+                </p>
+                
+                <h2>Clean Code Creates Better Experiences</h2>
+                <p>
+                    Behind every fast website is well-organized, efficient code. Visitors never see it, but they experience its impact with every click.
+                </p>
+                <p>
+                    Many websites become unnecessarily slow because they rely on excessive JavaScript, unused CSS files, oversized images, multiple third-party plugins, or outdated development practices. These elements force the browser to process more information before allowing users to interact with the page.
+                </p>
+                <p>
+                    Clean code removes those obstacles.
+                </p>
+                <p>
+                    It prioritizes efficiency, eliminates unnecessary resources, and ensures every component serves a purpose. The result is a website that feels smooth, responsive, and reliable regardless of the device being used.
+                </p>
+                
+                <blockquote class="article-pullquote">
+                    "Great code isn't about writing more—it's about writing only what's necessary."
+                </blockquote>
+                
+                <h2>Performance Builds Trust Before Content Does</h2>
+                <p>
+                    Imagine visiting two business websites.
+                </p>
+                <p>
+                    The first loads instantly, responds immediately, and guides you effortlessly through its pages.
+                </p>
+                <p>
+                    The second takes several seconds to react every time you click something.
+                </p>
+                <p>
+                    Even if both businesses offer identical services, which one feels more professional?
+                </p>
+                <p>
+                    Most people naturally trust the faster experience.
+                </p>
+                <p>
+                    Website performance influences how visitors perceive reliability, attention to detail, and professionalism. Before reading a single sentence about your company, users have already begun forming opinions based entirely on how your website behaves.
+                </p>
+                <p>
+                    This is why performance is no longer just a technical concern—it has become a branding factor.
+                </p>
+                
+                <h2>Why Lightweight Development Matters</h2>
+                <p>
+                    Modern websites often include animations, interactive components, videos, tracking scripts, and third-party integrations. While these features can improve functionality, they should never come at the expense of usability.
+                </p>
+                <p>
+                    Lightweight development focuses on delivering only what's necessary.
+                </p>
+                <p>
+                    Instead of loading unnecessary resources, optimized websites prioritize:
+                </p>
+                <ul>
+                    <li>Efficient HTML structure</li>
+                    <li>Clean CSS architecture</li>
+                    <li>Minimal JavaScript execution</li>
+                    <li>Optimized images</li>
+                    <li>Lazy loading where appropriate</li>
+                    <li>Responsive assets</li>
+                    <li>Reduced dependency on heavy plugins</li>
+                </ul>
+                <p>
+                    These improvements may seem small individually, but together they create noticeably faster experiences for visitors.
+                </p>
+                
+                <h2>Better Performance Supports Better SEO</h2>
+                <p>
+                    Search engines aim to recommend websites that provide positive user experiences. A responsive, technically optimized website is easier to crawl, easier to index, and more enjoyable for users to navigate.
+                </p>
+                <p>
+                    Clean development supports SEO by improving:
+                </p>
+                <ul>
+                    <li>Mobile usability</li>
+                    <li>Loading performance</li>
+                    <li>Crawl efficiency</li>
+                    <li>Accessibility</li>
+                    <li>User engagement</li>
+                    <li>Session duration</li>
+                    <li>Bounce rate</li>
+                </ul>
+                <p>
+                    While content remains essential, technical quality provides the foundation that allows great content to perform well in search results.
+                </p>
+                <p>
+                    SEO isn't just about keywords—it's also about delivering an experience worth recommending.
+                </p>
+                
+                <h2>Mobile Users Expect Instant Responses</h2>
+                <p>
+                    Today, most visitors browse websites from smartphones rather than desktop computers. Mobile devices often operate on slower networks and have fewer system resources, making optimization even more important.
+                </p>
+                <p>
+                    A website that performs well on a high-speed desktop connection may struggle significantly on a mobile device if it's overloaded with unnecessary scripts or large media files.
+                </p>
+                <p>
+                    Responsive design should be paired with responsive performance.
+                </p>
+                <p>
+                    Every visitor deserves the same smooth experience, regardless of screen size or internet speed.
+                </p>
+                
+                <h2>The Business Impact of Faster Websites</h2>
+                <p>
+                    Website speed influences far more than user satisfaction.
+                </p>
+                <p>
+                    A responsive website encourages visitors to stay longer, explore more pages, complete enquiry forms, and return in the future. It creates confidence throughout the customer journey.
+                </p>
+                <p>
+                    Small businesses often invest heavily in advertising to attract visitors. However, if the website itself creates friction, much of that investment is wasted before a conversation even begins.
+                </p>
+                <p>
+                    Improving performance is one of the few website enhancements that benefits both user experience and business growth simultaneously.
+                </p>
+                
+                <blockquote class="article-pullquote">
+                    "Every second your website saves is another opportunity to earn a customer's trust."
+                </blockquote>
+                
+                <h2>Final Thoughts</h2>
+                <p>
+                    Beautiful design may attract attention, but performance determines whether visitors remain engaged. Fast interactions, clean development, and efficient code work together to create experiences that feel effortless.
+                </p>
+                <p>
+                    For small businesses, these technical decisions have real business consequences. Every improvement in speed strengthens credibility, improves usability, and increases the likelihood that visitors become customers.
+                </p>
+                <p>
+                    A website shouldn't simply look professional—it should perform like one.
+                </p>
+                <p>
+                    At <strong>INKSUM</strong>, we believe exceptional websites are built where thoughtful design meets purposeful development. Every project is crafted with performance, clarity, and long-term scalability in mind, ensuring businesses create digital experiences that leave lasting impressions from the very first click.
+                </p>
+                
+                <p style="font-family: var(--font-heading); font-size: 20px; color: var(--accent-gold); font-weight: 600; margin-top: 15px; letter-spacing: 0.5px;">INKSUM — From Concept to Click.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles Section -->
+    <section class="related-articles-section" style="padding: 40px 0 80px 0; border-top: 1px solid var(--border-light); background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <h3 style="font-family: var(--font-heading); font-size: 22px; color: var(--text-primary); margin-bottom: 40px; text-align: center; text-transform: uppercase; letter-spacing: 1px;">Related Articles</h3>
+            <div class="insights-grid-layout reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+                
+                <!-- Card 1 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">SEO Writing</span>
+                        <h3 class="insight-title" style="font-size: 16px; margin: 10px 0;"><a href="5-key-seo-tactics-local-healthcare-platform-traffic.html">5 Key SEO Tactics That Boost Local Healthcare Platform Traffic</a></h3>
+                        <p class="insight-excerpt" style="font-size: 13.5px; line-height: 1.6;">Medical platforms require trust and precision. Discover how localized keyword mapping and informative patient resources drove regional clicks.</p>
+                    </div>
+                    <a href="5-key-seo-tactics-local-healthcare-platform-traffic.html" class="insight-link" style="font-size: 13px;">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">Brand Voice Strategy</span>
+                        <h3 class="insight-title" style="font-size: 16px; margin: 10px 0;"><a href="brand-voice-tone-of-voice-client-retention.html">How Defining Your Tone of Voice Commands High-Value Client Retention</a></h3>
+                        <p class="insight-excerpt" style="font-size: 13.5px; line-height: 1.6;">A consistent brand voice builds recognition, strengthens trust, and attracts the right clients. Discover how defining your tone of voice creates lasting customer relationships.</p>
+                    </div>
+                    <a href="brand-voice-tone-of-voice-client-retention.html" class="insight-link" style="font-size: 13px;">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">SEO Writing</span>
+                        <h3 class="insight-title" style="font-size: 16px; margin: 10px 0;"><a href="insights-article.html?article=semantic-seo">Semantic SEO: Moving Beyond Keyword Stuffing to Real Brand Authority</a></h3>
+                        <p class="insight-excerpt" style="font-size: 13.5px; line-height: 1.6;">Modern search engines evaluate topical depth rather than repetitive words. Learn how to structure resource libraries that rank naturally.</p>
+                    </div>
+                    <a href="insights-article.html?article=semantic-seo" class="insight-link" style="font-size: 13px;">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Editorial CTA Section -->
+    <section class="editorial-cta-section" style="padding: 80px 0; border-top: 1px solid var(--border-light); background: rgba(223, 186, 107, 0.02); text-align: center;">
+        <div class="container" style="max-width: 800px; margin: 0 auto; padding: 0 20px;">
+            <h2 style="font-family: var(--font-heading); font-size: 28px; color: var(--text-primary); margin-bottom: 15px; letter-spacing: -0.5px;">Build a Website That Performs as Good as It Looks</h2>
+            <p style="font-size: 15px; line-height: 1.7; color: var(--text-secondary); margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Beautiful design deserves exceptional performance. At INKSUM, we combine thoughtful development with strategic content to create websites that are fast, responsive, and built to convert.
+            </p>
+            <a href="#contact" class="btn btn-primary" style="padding: 12px 30px; font-size: 14px;">
+                Start Your Project &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- Custom Contact Form Section -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container contact-container">
+            <div class="contact-info reveal">
+                <span class="section-subtitle">Collaborate with us</span>
+                <h2 class="section-title">Need high-impact blogs written for your business?</h2>
+                <p class="contact-description">
+                    We specialize in deep industry research, SEO ranking parameters, and compelling cultural storytelling. Tell us about your business sectors and content goals.
+                </p>
+                <div class="contact-details">
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span>Email Us</span>
+                            <p>inksum.studio@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail-item">
+                        <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <span>WhatsApp Support</span>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper reveal">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="content-type" class="form-label">What Writing Support Do You Need?</label>
+                        <select id="content-type" class="form-input" required>
+                            <option value="seo-blogs" selected>SEO Blogs & Articles</option>
+                            <option value="web-copy">Website Copywriting</option>
+                            <option value="brand-story">Brand Story & Mission</option>
+                            <option value="ad-scripts">Ad Scripts & Promos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                        <textarea id="message" class="form-input form-textarea" placeholder="Describe your business, target keyword topics, and frequency of content requirements..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        Submit Content Request <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container footer-flex-layout">
+            <div class="footer-brand">
+                <a href="index.html#hero" class="footer-logo">
+                    <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 INKSUM. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Script file -->
+    <script src="script.js"></script>
+    
+    <!-- Fallback to ensure all content reveals correctly -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                document.querySelectorAll('.reveal').forEach(el => {
+                    el.classList.add('active');
+                });
+            }, 100);
+        });
+    </script>
+</body>
+</html>

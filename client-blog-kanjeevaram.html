@@ -25,7 +25,7 @@
         .article-container {
             max-width: 800px;
             margin: 0 auto;
-            padding: 0 24px;
+            padding: 0 24px 20px 24px;
         }
         
         .portfolio-banner {
@@ -76,6 +76,16 @@
             margin-top: 50px;
             margin-bottom: 20px;
             letter-spacing: -0.5px;
+        }
+        
+        .insight-title a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+        
+        .insight-title a:hover {
+            color: var(--accent-gold);
         }
         
         .article-pullquote {
@@ -192,10 +202,10 @@
                         </div>
                     </div>
                 </div>
-                <a href="index.html#portfolio" class="nav-link">Case Studies</a>
+                <a href="portfolio.html" class="nav-link">Case Studies</a>
                 <a href="index.html#process" class="nav-link">Process</a>
                 <a href="index.html#about" class="nav-link">About</a>
-                <a href="index.html#blogs" class="nav-link">Insights</a>
+                <a href="insights.html" class="nav-link">Insights</a>
                 <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
             </nav>
             
@@ -226,7 +236,7 @@
     </section>
 
     <!-- Main Content Section -->
-    <section class="child-content-section" style="padding-top: 0;">
+    <section class="child-content-section" style="padding-top: 0; padding-bottom: 0;">
         <div class="article-container">
             
             <!-- Portfolio Banner Callout -->
@@ -362,6 +372,46 @@
         </div>
     </section>
 
+    <!-- Related Articles Section -->
+    <section class="related-articles-section" style="padding: 40px 0 80px 0; border-top: 1px solid var(--border-light); background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <h3 style="font-family: var(--font-heading); font-size: 22px; color: var(--text-primary); margin-bottom: 40px; text-align: center; text-transform: uppercase; letter-spacing: 1px;">Related Articles</h3>
+            <div class="insights-grid-layout reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+                
+                <!-- Card 1 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">Brand Voice Strategy</span>
+                        <h3 class="insight-title" style="font-size: 16px; margin: 10px 0;"><a href="brand-voice-tone-of-voice-client-retention.html">How Defining Your Tone of Voice Commands High-Value Client Retention</a></h3>
+                        <p class="insight-excerpt" style="font-size: 13.5px; line-height: 1.6;">A consistent brand voice builds recognition, strengthens trust, and attracts the right clients. Discover how defining your tone of voice creates lasting customer relationships.</p>
+                    </div>
+                    <a href="brand-voice-tone-of-voice-client-retention.html" class="insight-link" style="font-size: 13px;">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">SEO Writing</span>
+                        <h3 class="insight-title" style="font-size: 16px; margin: 10px 0;"><a href="insights-article.html?article=semantic-seo">Semantic SEO: Moving Beyond Keyword Stuffing to Real Brand Authority</a></h3>
+                        <p class="insight-excerpt" style="font-size: 13.5px; line-height: 1.6;">Modern search engines evaluate topical depth rather than repetitive words. Learn how to structure resource libraries that rank naturally.</p>
+                    </div>
+                    <a href="insights-article.html?article=semantic-seo" class="insight-link" style="font-size: 13px;">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="insight-article-card">
+                    <div>
+                        <span class="insight-meta">AI</span>
+                        <h3 class="insight-title" style="font-size: 16px; margin: 10px 0;"><a href="insights-article.html?article=human-copywriting">The Fall of Bloated AI Drafts and the Rise of High-End Human Copywriting</a></h3>
+                        <p class="insight-excerpt" style="font-size: 13.5px; line-height: 1.6;">Generic AI drafts dilute search visibility. Explore why search engines penalize low-effort content and reward cultural authority.</p>
+                    </div>
+                    <a href="insights-article.html?article=human-copywriting" class="insight-link" style="font-size: 13px;">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
     <!-- Custom Contact Form Section -->
     <section class="contact-section" id="contact">
         <div class="container contact-container">
@@ -461,5 +511,16 @@
 
     <!-- Script file -->
     <script src="script.js"></script>
+    
+    <!-- Fallback to ensure all content reveals correctly -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                document.querySelectorAll('.reveal').forEach(el => {
+                    el.classList.add('active');
+                });
+            }, 100);
+        });
+    </script>
 </body>
 </html>

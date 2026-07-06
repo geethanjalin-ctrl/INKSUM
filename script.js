@@ -53,18 +53,24 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileToggle.addEventListener('click', toggleMenu);
     }
 
-    // Mobile dropdown toggle click
+    // Dropdown toggle click (Universal Click Activation)
     const dropdownToggle = document.querySelector('.dropdown-toggle');
     const hasDropdown = document.querySelector('.has-dropdown');
     
     if (dropdownToggle && hasDropdown) {
         dropdownToggle.addEventListener('click', (e) => {
-            if (window.innerWidth <= 768) {
-                e.preventDefault(); // Stop navigation to #services on mobile
-                hasDropdown.classList.toggle('active');
-            }
+            e.preventDefault(); // Stop default hash link navigation
+            e.stopPropagation(); // Prevent immediately closing via document click
+            hasDropdown.classList.toggle('active');
         });
     }
+
+    // Close dropdown when clicking anywhere outside of it
+    document.addEventListener('click', (e) => {
+        if (hasDropdown && !hasDropdown.contains(e.target)) {
+            hasDropdown.classList.remove('active');
+        }
+    });
 
     // Close mobile menu when clicking any link that isn't the dropdown toggle
     const menuLinks = navMenu.querySelectorAll('a:not(.dropdown-toggle)');
@@ -232,13 +238,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const emailInput = form.querySelector('input[type="email"]');
         const emailGroup = emailInput ? emailInput.closest('.form-group') : null;
         
-        if (emailGroup) {
-            const whatsappGroup = document.createElement('div');
+        let whatsappGroup = null;
+        if (emailGroup && !form.querySelector('#whatsapp')) {
+            whatsappGroup = document.createElement('div');
             whatsappGroup.className = 'form-group';
             whatsappGroup.innerHTML = `
                 <label for="whatsapp" class="form-label">WhatsApp Number</label>
-                <div class="phone-input-group" style="display: flex; gap: 8px;">
-                    <select id="countryCode" class="form-input" style="width: 100px; flex-shrink: 0;" required>
+                <div class="phone-input-group">
+                    <select id="countryCode" class="form-input" required>
                         <option value="+91" selected>+91 (IN)</option>
                         <option value="+1">+1 (US)</option>
                         <option value="+44">+44 (UK)</option>
@@ -253,10 +260,28 @@ document.addEventListener('DOMContentLoaded', () => {
                         <option value="+94">+94 (LK)</option>
                         <option value="+977">+977 (NP)</option>
                     </select>
-                    <input type="tel" id="whatsapp" class="form-input" placeholder="98765 43210" style="flex-grow: 1;" required>
+                    <input type="tel" id="whatsapp" class="form-input" placeholder="98765 43210" required>
                 </div>
             `;
             emailGroup.parentNode.insertBefore(whatsappGroup, emailGroup.nextSibling);
+        }
+
+        // 2. Inject Service field if missing dynamically
+        const serviceSelect = form.querySelector('#service');
+        if (!serviceSelect && emailGroup) {
+            const serviceGroup = document.createElement('div');
+            serviceGroup.className = 'form-group';
+            serviceGroup.innerHTML = `
+                <label for="service" class="form-label">What Service Do You Need?</label>
+                <select id="service" class="form-input" required>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="content">Content & Copywriting</option>
+                    <option value="web">Website Building</option>
+                    <option value="both">Both (Content + Website)</option>
+                </select>
+            `;
+            const referenceNode = whatsappGroup || emailGroup;
+            referenceNode.parentNode.insertBefore(serviceGroup, referenceNode.nextSibling);
         }
         
         // 2. Replace submit button with dual buttons & trust note dynamically
@@ -451,10 +476,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 };
 
                 // Send Primary Email
-                emailjs.send("service_r59d89v", "template_mqtvd3i", templateParams)
+                emailjs.send("service_a8zb0jt", "template_mqtvd3i", templateParams)
                     .then(() => {
                         // Success! Trigger Auto Reply in background
-                        emailjs.send("service_r59d89v", "template_p4pl5mm", templateParams)
+                        emailjs.send("service_a8zb0jt", "template_p4pl5mm", templateParams)
                             .catch(err => console.error("Auto Reply failed to send:", err));
 
                         // Reset form and state
