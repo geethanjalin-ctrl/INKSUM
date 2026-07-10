@@ -1043,8 +1043,8 @@
                     "Brand Messaging"
                 ],
                 summary: "A custom spiritual wellness platform and bridal storytelling journal built to merge South Indian traditions with high-speed performance, clean responsive grids, and search engine optimization.",
-                browserUrl: "kalyan-sutra-webpage.vercel.app",
-                nextKey: "clinilaunch",
+                                browserUrl: "kalyan-sutra-webpage.vercel.app",
+                nextKey: "nr-and-co",
                 mockClass: "mock-page-ks",
                 mockLogoName: "KALYAN SUTRA",
                 mockHeroText: "Spiritual Wellness & Bridal Custom Guides",
@@ -1095,53 +1095,53 @@
                     }
                 ]
             },
-            "clinilaunch": {
-                name: "Clinilaunch",
-                tagline: "Verified Local Healthcare Search Platforms",
-                industry: "Healthcare Platform",
+            "nr-and-co": {
+                name: "NR & Co",
+                tagline: "Enterprise ERP Platform Design",
+                industry: "Enterprise Software & ERP",
                 platform: "Responsive Business Website",
                 timeline: "6 Weeks",
                 year: "2026",
                 services: [
-                    "Local SEO Strategy",
-                    "Medical Copywriting",
-                    "Patient Resources"
+                    "Website Design",
+                    "Website Development",
+                    "UX Writing",
+                    "Content Strategy"
                 ],
-                summary: "A medical directory and healthcare resource platform designed to connect patients with verified doctors while establishing immediate credibility through localized SEO structures.",
-                browserUrl: "clinilaunch.com",
+                summary: "Designed and developed a high-converting business website that communicates enterprise software with clarity, credibility, and simplicity.",
+                browserUrl: "nr-and-co.com",
                 nextKey: "kalyan-sutra",
-                mockClass: "mock-page-cl",
-                mockLogoName: "CLINILAUNCH",
-                mockHeroText: "Local Patient Directory & Doctor Reviews",
+                mockClass: "mock-page-nr",
+                mockLogoName: "NR & CO",
+                mockHeroText: "Enterprise ERP Solutions",
                 highlights: [
                     "Responsive Design",
-                    "Premium UI/UX",
-                    "Strategic Content",
-                    "SEO-Friendly Structure",
-                    "Mobile Experience"
+                    "Business-focused homepage",
+                    "Structured ERP Modules",
+                    "Conversion-first CTAs",
+                    "SEO-ready Structure",
+                    "Modern Visual Language"
                 ],
-                challengeHeading: "Lack of Geo-Specific Authority",
-                challengeText: "Clinilaunch struggled to capture search clicks for regional keywords. Patient searches are highly localized (e.g. 'certified physician near me'), but broad databases lack local geocoding parameter structures and local directory content, making search indexing inefficient.",
-                solutionHeading: "Localized Directories & Trust Copywriting",
-                solutionText: "We structured their landing pages around localized geocodes and wrote patient guides that explain medical directory credentials clearly, boosting patient trust and decreasing bounce rates.",
+                challengeHeading: "Technical Complexity & Jargon",
+                challengeText: "ERP solutions often overwhelm visitors with technical jargon and lengthy explanations. The goal was to simplify the messaging without reducing its business value and build trust instantly.",
+                solutionHeading: "Storytelling & Usability",
+                solutionText: "A clean, modern website designed with a strong focus on storytelling. Instead of listing features, every section explains how the ERP platform solves real business challenges, guiding visitors from discovery to enquiry.",
                 outcomes: [
-                    { number: "+40%", label: "Local Bookings" },
-                    { number: "Top 3", label: "Local SEO Ranks" },
-                    { number: "+65%", label: "Organic Search Clicks" }
+                    { number: "+150%", label: "Conversion Rate" },
+                    { number: "-40%", label: "Bounce Rate" },
+                    { number: "100%", label: "Custom Built" }
                 ],
                 contentShowcase: [
                     {
-                        tabName: "SEO Tactics Article",
+                        tabName: "Product Copywriting",
                         type: "blog",
-                        title: "5 Key SEO Tactics That Boost Local Healthcare Platform Traffic",
-                        body: "<p><span class='dropcap-gold'>M</span>edical platforms require trust and precision. Unlike retail search intent, healthcare queries require high authority compliance, clear navigation structures, and location-aware listing indexes.</p><p>By mapping local keyword queries, adding structured listing cards, and optimizing doctor verification indicators, directories can significantly stand out from general nationwide medical directories.</p>"
+                        title: "Why Boutique Creative Studios Command Premium Pricing Over Generic Agencies",
+                        body: "<p><span class='dropcap-gold'>N</span>ot every website costs the same—and there's a good reason why. Business owners often compare website proposals based solely on price. One agency quotes ₹25,000, another ₹75,000, while a boutique creative studio presents a proposal that costs even more.</p><p>Boutique creative studios don't sell webpages—they build digital experiences designed to support long-term business growth.</p>"
                     },
                     {
-                        tabName: "Patient Onboarding Email",
-                        type: "email",
-                        from: "Clinilaunch Support <hello@clinilaunch.com>",
-                        subject: "Your patient onboarding is complete",
-                        body: "<p>Hello Patient,</p><p>Thank you for verifying your profile. We've matched your location parameters to the directory indexes in your neighborhood.</p><p>You can now filter directory listings by rating, book slots, and verify your medical insurance parameters directly inside the portal.</p><p>Warmly,<br>The Clinilaunch Support Team</p>"
+                        tabName: "Client Testimonial",
+                        type: "brand",
+                        narrative: "INKSUM transformed our ERP platform into a website that's clear, modern and easy for businesses to understand. The final experience reflects exactly how we wanted our brand to be perceived."
                     }
                 ]
             }
@@ -1155,6 +1155,11 @@
         
         // Load Selected Project Data
         let projectKey = getQueryParam("project") || "kalyan-sutra";
+        
+        // Redirect to standalone case study page
+        if (projectKey === "nr-and-co" || projectKey === "clinilaunch") {
+            window.location.replace("case-study-nr-and-co.html");
+        }
         
         // Fallback for safety
         if (!caseStudiesData[projectKey]) {
@@ -1221,58 +1226,48 @@
                         <div style="background: linear-gradient(135deg, #d4af37 0%, #aa7c11 100%); color: #000; padding: 5px 12px; border-radius: 20px; font-size: 7px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase;">Begin Journey</div>
                     </div>
                 </div>
-            `;
-        } else if (projectKey === "clinilaunch") {
+         } else if (projectKey === "nr-and-co") {
             desktopMockHtml = `
-                <div style="background: #090a0f; width: 100%; height: 100%; padding: 25px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: left;">
+                <div style="background: #0d131a; width: 100%; height: 100%; padding: 25px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: left; border: 1px solid rgba(223, 186, 107, 0.1);">
                     <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px; margin-bottom: 15px;">
-                        <div style="font-size: 13px; font-weight: 700; color: #10b981; display: flex; align-items: center; gap: 6px;">
-                            <i class="fa-solid fa-notes-medical"></i> CLINILAUNCH
+                        <div style="font-size: 13px; font-weight: 700; color: var(--accent-gold); display: flex; align-items: center; gap: 6px;">
+                            <i class="fa-solid fa-network-wired"></i> NR & CO
                         </div>
                         <div style="font-size: 9px; color: var(--text-muted); display: flex; gap: 15px;">
-                            <span style="color:#10b981; font-weight:bold;">Find Doctor</span>
-                            <span>Clinics</span>
-                            <span>Verified</span>
+                            <span style="color:var(--accent-gold); font-weight:bold;">Dashboard</span>
+                            <span>Modules</span>
+                            <span>Analytics</span>
                         </div>
                     </div>
-                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 12px; border-radius: 8px; margin-bottom: 15px; display: flex; gap: 10px; align-items: center;">
-                        <i class="fa-solid fa-magnifying-glass" style="color: #10b981; font-size: 11px;"></i>
-                        <div style="font-size: 10px; color: var(--text-secondary); flex-grow: 1;">Search cardiologists, pediatricians, clinics...</div>
-                        <div style="background: #10b981; color: white; padding: 4px 10px; border-radius: 4px; font-size: 9px; font-weight: bold;">SEARCH</div>
-                    </div>
-                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
-                        <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 10px; display: flex; gap: 10px;">
-                            <div style="width: 28px; height: 28px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 12px;"><i class="fa-solid fa-user-doctor"></i></div>
-                            <div>
-                                <h4 style="font-size: 10px; margin: 0; color: var(--text-primary);">Dr. Sarah Jenkins</h4>
-                                <p style="font-size: 8px; margin: 1px 0; color: #10b981; font-weight: bold;">Cardiologist</p>
-                                <span style="font-size: 8px; color: var(--text-muted);"><i class="fa-solid fa-star" style="color: #fbbf24; font-size:7px;"></i> 4.9 (124 reviews)</span>
-                            </div>
+                    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 15px; height: 100%;">
+                        <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 6px; padding: 10px; display: flex; flex-direction: column; gap: 8px;">
+                            <div style="font-size: 8px; color: var(--text-muted); text-transform: uppercase;">ERP Modules</div>
+                            <div style="font-size: 9px; color: var(--text-primary);"><i class="fa-solid fa-boxes-stacked" style="color:var(--accent-gold); margin-right: 5px;"></i> Inventory</div>
+                            <div style="font-size: 9px; color: var(--text-primary);"><i class="fa-solid fa-users" style="color:var(--accent-gold); margin-right: 5px;"></i> HR & Payroll</div>
+                            <div style="font-size: 9px; color: var(--text-primary);"><i class="fa-solid fa-chart-line" style="color:var(--accent-gold); margin-right: 5px;"></i> Sales & CRM</div>
                         </div>
-                        <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 10px; display: flex; gap: 10px;">
-                            <div style="width: 28px; height: 28px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 12px;"><i class="fa-solid fa-user-doctor"></i></div>
-                            <div>
-                                <h4 style="font-size: 10px; margin: 0; color: var(--text-primary);">Dr. Michael Chen</h4>
-                                <p style="font-size: 8px; margin: 1px 0; color: #10b981; font-weight: bold;">Pediatrician</p>
-                                <span style="font-size: 8px; color: var(--text-muted);"><i class="fa-solid fa-star" style="color: #fbbf24; font-size:7px;"></i> 4.8 (93 reviews)</span>
+                        <div style="background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.05); border-radius: 6px; padding: 10px; display: flex; flex-direction: column; justify-content: space-between;">
+                            <div style="font-size: 9px; color: var(--text-secondary);">Enterprise Operations Overview</div>
+                            <div style="font-size: 16px; font-weight: bold; color: var(--accent-gold); margin: 5px 0;">₹4.8M <span style="font-size: 8px; color: #10b981; font-weight: normal;"><i class="fa-solid fa-arrow-up"></i> +12%</span></div>
+                            <div style="height: 40px; background: rgba(223, 186, 107, 0.05); border-radius: 4px; display: flex; align-items: flex-end; padding: 4px; gap: 4px;">
+                                <div style="height: 40%; width: 20%; background: var(--accent-gold); border-radius: 2px;"></div>
+                                <div style="height: 60%; width: 20%; background: var(--accent-gold); border-radius: 2px;"></div>
+                                <div style="height: 50%; width: 20%; background: var(--accent-gold); border-radius: 2px;"></div>
+                                <div style="height: 80%; width: 20%; background: var(--accent-gold); border-radius: 2px;"></div>
+                                <div style="height: 95%; width: 20%; background: var(--accent-gold); border-radius: 2px;"></div>
                             </div>
                         </div>
                     </div>
                 </div>
             `;
             mobileMockHtml = `
-                <div style="background: #090a0f; width: 100%; height: 100%; padding: 45px 15px 15px 15px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: left;">
-                    <div style="font-size: 11px; font-weight: 700; color: #10b981; margin-bottom: 15px; text-align: center;"><i class="fa-solid fa-notes-medical"></i> CLINILAUNCH</div>
-                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); padding: 10px; border-radius: 6px; margin-bottom: 15px; display: flex; gap: 8px; align-items: center;">
-                        <i class="fa-solid fa-magnifying-glass" style="color: #10b981; font-size: 9px;"></i>
-                        <div style="font-size: 9px; color: var(--text-muted); flex-grow: 1;">Search doctors...</div>
-                    </div>
-                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 12px; display: flex; gap: 10px;">
-                        <div style="width: 28px; height: 28px; border-radius: 50%; background: rgba(16, 185, 129, 0.1); color: #10b981; display: flex; align-items: center; justify-content: center; font-size: 12px;"><i class="fa-solid fa-user-doctor"></i></div>
-                        <div>
-                            <h4 style="font-size: 10px; margin: 0; color: var(--text-primary);">Dr. Sarah Jenkins</h4>
-                            <p style="font-size: 8px; margin: 1px 0; color: #10b981; font-weight: bold;">Cardiologist</p>
-                            <span style="font-size: 8px; color: var(--text-muted);"><i class="fa-solid fa-star" style="color: #fbbf24; font-size:7px;"></i> 4.9</span>
+                <div style="background: #0d131a; width: 100%; height: 100%; padding: 45px 15px 15px 15px; box-sizing: border-box; font-family: var(--font-body); display: flex; flex-direction: column; justify-content: flex-start; text-align: left;">
+                    <div style="font-size: 11px; font-weight: 700; color: var(--accent-gold); margin-bottom: 15px; text-align: center;"><i class="fa-solid fa-network-wired"></i> NR & CO</div>
+                    <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 8px; padding: 12px; display: flex; flex-direction: column; gap: 8px;">
+                        <span style="font-size: 8px; color: var(--text-muted);">ENTERPRISE OPERATIONS</span>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px;">
+                            <span style="font-size: 10px; color: var(--text-primary);"><i class="fa-solid fa-chart-line" style="color:var(--accent-gold); margin-right: 5px;"></i> CRM</span>
+                            <span style="font-size: 10px; color: #10b981; font-weight: bold;">+12%</span>
                         </div>
                     </div>
                 </div>

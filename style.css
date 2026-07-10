@@ -3397,8 +3397,8 @@ body.modal-open {
     color: var(--accent-gold);
 }
 
-.cl-preview {
-    background: linear-gradient(135deg, #09131d 0%, #03080e 100%);
+.nr-preview {
+    background: linear-gradient(135deg, #0d131a 0%, #05080c 100%);
     width: 100%;
     height: 100%;
     display: flex;
@@ -3411,11 +3411,11 @@ body.modal-open {
     box-sizing: border-box;
 }
 
-.cl-logo {
+.nr-logo {
     font-family: var(--font-heading);
     font-size: 16px;
     font-weight: 800;
-    color: #10b981;
+    color: var(--accent-gold);
     letter-spacing: 2px;
     margin-bottom: 8px;
     display: flex;
@@ -3423,19 +3423,19 @@ body.modal-open {
     gap: 8px;
 }
 
-.cl-hero-line {
+.nr-hero-line {
     font-size: 10px;
     color: var(--text-muted);
     letter-spacing: 1px;
     text-transform: uppercase;
 }
 
-.cl-shapes {
+.nr-shapes {
     position: absolute;
     width: 80%;
     bottom: 20px;
     height: 30px;
-    border-top: 1px solid rgba(16, 185, 129, 0.1);
+    border-top: 1px solid rgba(223, 186, 107, 0.1);
     display: flex;
     justify-content: space-around;
 }

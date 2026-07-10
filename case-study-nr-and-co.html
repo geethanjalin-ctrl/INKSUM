@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore how INKSUM transformed NR & Co's complex ERP system into a modern, high-converting enterprise website built with clarity and purpose.">
+    <title>NR & Co Case Study | INKSUM Creative Studio</title>
+    
+    <!-- Tab Icon (Monogram) -->
+    <link rel="icon" type="image/png" href="Monogram.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Standalone Custom Case Study Styles -->
+    <style>
+        .cs-master-hero {
+            padding: 120px 0 60px 0;
+            background: linear-gradient(180deg, rgba(8, 10, 15, 0.4) 0%, rgba(6, 7, 10, 1) 100%);
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .cs-header-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: flex-start;
+        }
+        
+        @media (max-width: 991px) {
+            .cs-header-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+        
+        .cs-header-left {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        
+        .cs-project-title {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.1;
+            margin: 10px 0;
+        }
+        
+        .cs-metadata-box {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px 30px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-light);
+            margin-top: 12px;
+        }
+        
+        .metadata-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #9ca3af;
+            display: block;
+            margin-bottom: 6px;
+        }
+        
+        .metadata-val {
+            font-size: 14px;
+            color: var(--text-primary);
+            font-weight: 500;
+            line-height: 1.6;
+        }
+        
+        .cs-header-right {
+            padding-left: 20px;
+        }
+        
+        @media (max-width: 991px) {
+            .cs-header-right {
+                padding-left: 0;
+            }
+        }
+        
+        .cs-summary-title {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        
+        .cs-summary-text {
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--text-secondary);
+        }
+        
+        /* Overlapping Mockup Presentation */
+        .showcase-wrapper-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--border-light);
+            background: rgba(255,255,255,0.01);
+        }
+        
+        /* Process Section styles */
+        .process-section {
+            padding: 100px 0;
+            border-bottom: 1px solid var(--border-light);
+            position: relative;
+        }
+        
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 991px) {
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .process-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 24px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        
+        .process-card:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-5px);
+        }
+        
+        .process-step-num {
+            font-family: var(--font-heading);
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .process-step-title {
+            font-family: var(--font-heading);
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+        
+        .process-step-desc {
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--text-muted);
+        }
+        
+        /* Features Section */
+        .features-section {
+            padding: 100px 0;
+            border-bottom: 1px solid var(--border-light);
+            background: rgba(255,255,255,0.01);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 991px) {
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .feature-card-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .feature-card-box:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-5px);
+        }
+        
+        .feature-card-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 8px;
+            background: rgba(223, 186, 107, 0.1);
+            color: var(--accent-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+        
+        .feature-card-title {
+            font-family: var(--font-heading);
+            font-size: 19px;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+        
+        .feature-card-desc {
+            font-size: 14px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+        
+        /* Tech Stack tags */
+        .tech-tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .tech-tag {
+            background: var(--bg-surface-elevated);
+            border: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .tech-tag:hover {
+            border-color: var(--accent-gold);
+            color: var(--accent-gold);
+        }
+        
+        /* Testimonial block layout */
+        .testimonial-block-wrapper {
+            padding: 100px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+        
+        .testimonial-card-single {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 50px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        
+        @media (max-width: 576px) {
+            .testimonial-card-single {
+                padding: 30px 20px;
+            }
+        }
+        
+        .testimonial-quote-icon {
+            font-size: 32px;
+            color: var(--accent-gold);
+            margin-bottom: 25px;
+            opacity: 0.6;
+        }
+        
+        .testimonial-body-text {
+            font-family: var(--font-body);
+            font-size: 20px;
+            line-height: 1.7;
+            color: var(--text-primary);
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+        
+        .testimonial-client-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .testimonial-client-name {
+            font-family: var(--font-heading);
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+        
+        .testimonial-client-role {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+    <!-- Ambient background light effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="Monogram.png" alt="INKSUM Monogram" class="nav-logo-icon">
+                <span class="logo-text">INKSUM</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#hero" class="nav-link">Home</a>
+                <div class="nav-item has-dropdown">
+                    <a href="index.html#services" class="nav-link dropdown-toggle">Services <i class="fa-solid fa-chevron-down nav-icon"></i></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid">
+                            <!-- Card 1 -->
+                            <a href="web-development.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                                <h4 class="mega-card-title">Website Design & Development</h4>
+                                <p class="mega-card-desc">Modern websites crafted to communicate clearly, build trust and help businesses grow online.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 2 -->
+                            <a href="content-writing.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                                <h4 class="mega-card-title">Copywriting & Content</h4>
+                                <p class="mega-card-desc">Strategic content that connects with audiences and drives meaningful action.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                            <!-- Card 3 -->
+                            <a href="brand-messaging.html" class="mega-card">
+                                <div class="mega-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                                <h4 class="mega-card-title">Brand Strategy</h4>
+                                <p class="mega-card-desc">Helping businesses define their voice, story and digital identity.</p>
+                                <span class="mega-card-link">Learn More <i class="fa-solid fa-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <a href="portfolio.html" class="nav-link active">Case Studies</a>
+                <a href="index.html#process" class="nav-link">Process</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="insights.html" class="nav-link">Insights</a>
+                <a href="#contact" class="nav-link nav-cta-mobile">Let's Talk</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-nav-cta">Let's Talk</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Master Case Study Hero -->
+    <section class="cs-master-hero">
+        <div class="container">
+            <div class="badge-container">
+                <span class="hero-badge">Featured Case Study</span>
+            </div>
+            
+            <div class="cs-header-grid" style="margin-top: 20px;">
+                <!-- Left Column -->
+                <div class="cs-header-left">
+                    <h1 class="cs-project-title gradient-text">NR & Co</h1>
+                    <div style="font-family: var(--font-heading); font-size: 13px; color: var(--accent-gold); letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; margin-bottom: 5px;">Enterprise ERP Platform Design</div>
+                    
+                    <div class="cs-metadata-box">
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Industry</span>
+                            <div class="metadata-val">Enterprise Software & ERP</div>
+                        </div>
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Platform</span>
+                            <div class="metadata-val">Responsive Business Website</div>
+                        </div>
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Timeline</span>
+                            <div class="metadata-val">6 Weeks</div>
+                        </div>
+                        <div class="cs-meta-item">
+                            <span class="metadata-label">Year</span>
+                            <div class="metadata-val">2026</div>
+                        </div>
+                        <div class="cs-meta-item" style="grid-column: span 2;">
+                            <span class="metadata-label">Services Delivered</span>
+                            <div class="metadata-val" style="color: var(--accent-gold);">Website Design • Website Development • UX Writing • Content Strategy</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column -->
+                <div class="cs-header-right">
+                    <h3 class="cs-summary-title">Project Overview</h3>
+                    <p class="cs-summary-text">
+                        Designed and developed a premium, high-converting business website that translates a technically complex ERP ecosystem into an engaging, benefit-driven digital experience. Instead of overwhelming visitors with software jargon, the platform focuses on clarity, operation storytelling, and visual structure to build immediate authority and capture business inquiries.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Website Showcase Section -->
+    <section class="showcase-wrapper-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto 30px auto;">
+                <span class="section-subtitle">Interface Preview</span>
+                <h2 class="section-title" style="font-size: 30px;">ERP Dashboard Showcase</h2>
+            </div>
+            
+            <div class="mockups-display-container reveal" style="height: auto; max-width: 1000px; margin: 0 auto 40px auto;">
+                <img src="erp_showcase_featured.png" alt="NR & Co ERP Dashboard Showcase" style="width: 100%; border-radius: 12px; border: 1px solid var(--border-light); box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6); display: block;">
+            </div>
+            
+            <!-- Project Highlights checklist -->
+            <div class="highlights-container reveal" id="highlightsList">
+                <div class="highlight-item"><i class="fa-solid fa-check"></i> Responsive Design</div>
+                <div class="highlight-item"><i class="fa-solid fa-check"></i> Business-focused homepage</div>
+                <div class="highlight-item"><i class="fa-solid fa-check"></i> Structured ERP Modules</div>
+                <div class="highlight-item"><i class="fa-solid fa-check"></i> Conversion-first CTAs</div>
+                <div class="highlight-item"><i class="fa-solid fa-check"></i> SEO-ready Structure</div>
+                <div class="highlight-item"><i class="fa-solid fa-check"></i> Modern Visual Language</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Narrative Section: Challenge & Solution -->
+    <section class="cs-narrative-section">
+        <div class="container">
+            <div class="cs-narrative-grid">
+                <div class="reveal">
+                    <span class="narrative-title">Business Challenge</span>
+                    <h2 class="narrative-heading">Technical Complexity & Jargon</h2>
+                    <p class="narrative-text">
+                        ERP systems are complex operations machines. They coordinate logistics, payroll, sales, and accounts. Consequently, marketing them often leads to overwhelming technical explanations. NR & Co struggled to communicate their platform's value proposition without alienating prospects. The key challenge was translating their complex technical ecosystem into a benefit-driven story that business leaders could immediately understand and trust.
+                    </p>
+                </div>
+                <div class="reveal">
+                    <span class="narrative-title">Creative Solution</span>
+                    <h2 class="narrative-heading">Storytelling & Intuitive Usability</h2>
+                    <p class="narrative-text">
+                        We designed a custom web experience centered around user outcomes. Rather than listing features, the interface details how the software optimizes daily workflows (e.g., automated stock updates, seamless CRM syncing). Using clean typography, gold highlights, and structured modules, we built a navigation pattern that leads users directly from discovery to booking a custom demo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <span class="section-subtitle">Methodology</span>
+                <h2 class="section-title" style="font-size: 30px;">The Design Process</h2>
+                <p style="color: var(--text-muted); font-size: 14px; margin-top: 10px;">Our step-by-step approach to transforming technical complexity into corporate clarity.</p>
+            </div>
+            
+            <div class="process-grid reveal">
+                <div class="process-card">
+                    <span class="process-step-num">01 / DISCOVERY</span>
+                    <h4 class="process-step-title">Research</h4>
+                    <p class="process-step-desc">Deconstructing NR & Co's ERP module architecture and identifying core user pain points across industries.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step-num">02 / STRUCTURE</span>
+                    <h4 class="process-step-title">Architecture</h4>
+                    <p class="process-step-desc">Organizing the layout hierarchy to ensure modules are distinct, filterable, and accessible within two clicks.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step-num">03 / WRITING</span>
+                    <h4 class="process-step-title">UX Copy</h4>
+                    <p class="process-step-desc">Rewriting system jargon into high-impact, benefit-driven product microcopy targeting operational heads.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step-num">04 / CREATIVE</span>
+                    <h4 class="process-step-title">UI Design</h4>
+                    <p class="process-step-desc">Crafting a dark, gold-themed layout to establish corporate authority, luxury aesthetics, and visual rhythm.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step-num">05 / BUILD</span>
+                    <h4 class="process-step-title">Engineering</h4>
+                    <p class="process-step-desc">Writing high-performance, responsive code with smooth animations and SEO structured data indexing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header reveal" style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <span class="section-subtitle">Functional Design</span>
+                <h2 class="section-title" style="font-size: 30px;">Core Web Capabilities</h2>
+            </div>
+            
+            <div class="features-grid reveal">
+                <div class="feature-card-box">
+                    <div class="feature-card-icon"><i class="fa-solid fa-home"></i></div>
+                    <h4 class="feature-card-title">Business-Focused Hero</h4>
+                    <p class="feature-card-desc">An instant, conversion-focused landing page that maps ERP advantages to organizational efficiency within seconds.</p>
+                </div>
+                <div class="feature-card-box">
+                    <div class="feature-card-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <h4 class="feature-card-title">Interactive Module Index</h4>
+                    <p class="feature-card-desc">An intuitive module selector allowing leads to explore CRM, inventory, HR and account pipelines dynamically.</p>
+                </div>
+                <div class="feature-card-box">
+                    <div class="feature-card-icon"><i class="fa-solid fa-arrow-pointer"></i></div>
+                    <h4 class="feature-card-title">Strategic Action Triggers</h4>
+                    <p class="feature-card-desc">Optimized enquiry buttons placed contextually next to benefit lists to lower barriers for lead generation.</p>
+                </div>
+                <div class="feature-card-box">
+                    <div class="feature-card-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                    <h4 class="feature-card-title">Lightning Performance</h4>
+                    <p class="feature-card-desc">Lightweight visual mockups and optimized scripts that load in under 1 second, preserving user attention.</p>
+                </div>
+                <div class="feature-card-box">
+                    <div class="feature-card-icon"><i class="fa-solid fa-search"></i></div>
+                    <h4 class="feature-card-title">SEO Schema Mapping</h4>
+                    <p class="feature-card-desc">Embedded JSON-LD schema matching software specifications to capture authority in search engine rankings.</p>
+                </div>
+                <div class="feature-card-box">
+                    <div class="feature-card-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h4 class="feature-card-title">Mobile-First Responsiveness</h4>
+                    <p class="feature-card-desc">Flawless scaling across tablets and mobile viewports, maintaining spacing, text readability, and tap layouts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Outcome Section -->
+    <section class="cs-narrative-section" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="reveal" style="text-align: center; max-width: 700px; margin: 0 auto;">
+                <span class="narrative-title">Project Outcome</span>
+                <h2 class="narrative-heading" style="font-size: 32px;">Key Performance Metrics</h2>
+                <p class="narrative-text" style="font-size: 17px; margin-bottom: 40px;">
+                    Our strategic adjustments directly influenced user engagement, platform speed, and overall digital credibility.
+                </p>
+                
+                <div class="outcome-stat-row" id="outcomeStats" style="margin-bottom: 40px;">
+                    <div class="stat-item-box">
+                        <span class="stat-number">+150%</span>
+                        <span class="stat-label">Lead Enquiries</span>
+                    </div>
+                    <div class="stat-item-box">
+                        <span class="stat-number">-40%</span>
+                        <span class="stat-label">Bounce Rate</span>
+                    </div>
+                    <div class="stat-item-box">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Mobile Usability</span>
+                    </div>
+                </div>
+
+                <div class="results-list" style="text-align: left; max-width: 550px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; font-size: 15px; color: var(--text-secondary); line-height: 1.6;">
+                    <div><i class="fa-solid fa-circle-check" style="color:var(--accent-gold); margin-right: 10px;"></i> Modernized NR & Co's digital presence completely</div>
+                    <div><i class="fa-solid fa-circle-check" style="color:var(--accent-gold); margin-right: 10px;"></i> Simplified complex ERP modules into readable business steps</div>
+                    <div><i class="fa-solid fa-circle-check" style="color:var(--accent-gold); margin-right: 10px;"></i> Improved site copy clarity and navigation structure</div>
+                    <div><i class="fa-solid fa-circle-check" style="color:var(--accent-gold); margin-right: 10px;"></i> Strengthened brand credibility with luxury black/gold styling</div>
+                    <div><i class="fa-solid fa-circle-check" style="color:var(--accent-gold); margin-right: 10px;"></i> Built a scalable code engine ready for future product extensions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Used Section -->
+    <section class="cs-narrative-section">
+        <div class="container">
+            <div class="reveal" style="max-width: 700px; margin: 0 auto; text-align: center;">
+                <span class="narrative-title">Tech Stack & Frameworks</span>
+                <h2 class="narrative-heading" style="font-size: 28px; margin-bottom: 20px;">Built With Purpose</h2>
+                
+                <div class="tech-tags-container" style="justify-content: center;">
+                    <span class="tech-tag">Antigravity Web Engine</span>
+                    <span class="tech-tag">Responsive Grid Layouts</span>
+                    <span class="tech-tag">Semantic HTML5</span>
+                    <span class="tech-tag">CSS3 Variables</span>
+                    <span class="tech-tag">Vanilla Javascript</span>
+                    <span class="tech-tag">FontAwesome Icons</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonial Section -->
+    <section class="testimonial-block-wrapper">
+        <div class="container">
+            <div class="testimonial-card-single reveal">
+                <i class="fa-solid fa-quote-left testimonial-quote-icon"></i>
+                <p class="testimonial-body-text">
+                    "INKSUM transformed our ERP platform into a website that's clear, modern and easy for businesses to understand. The final experience reflects exactly how we wanted our brand to be perceived."
+                </p>
+                <div class="testimonial-client-info">
+                    <span class="testimonial-client-name">NR & Co</span>
+                    <span class="testimonial-client-role">Management Team</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Next Case Study Section -->
+    <section class="cs-narrative-section">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+                <div>
+                    <span class="narrative-title" style="margin-bottom: 6px;">Next Case Study</span>
+                    <h3 style="font-family: var(--font-heading); font-size: 24px; color: var(--text-primary);">Kalyan Sutra (Wellness & Matrimony)</h3>
+                </div>
+                <a href="case-study-kalyan-sutra.html" class="btn btn-secondary-icon">
+                    Read Case Study <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Let's Build Yours CTA -->
+    <section class="contact-section" id="contact" style="border-top: none;">
+        <div class="container">
+            <div class="contact-container reveal">
+                <div class="contact-info">
+                    <span class="section-subtitle">Let's Build Yours</span>
+                    <h2 class="section-title">Transform Your Idea Into a Digital Experience.</h2>
+                    <p class="contact-desc">
+                        Whether you are a growing entrepreneur, a boutique service agency, or a local directory, let us design, write, and engineer a high-performing digital asset for you.
+                    </p>
+                    <div class="contact-direct">
+                        <a href="mailto:hello@inksum.com" class="direct-link"><i class="fa-regular fa-envelope"></i> hello@inksum.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Tell Us About Your Brand Goals</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="What are your goals? Let's discuss strategy, design, or copywriting..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <div class="form-success-msg" id="successMsg">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! We will get back to you shortly.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container footer-flex-layout">
+            <div class="footer-brand">
+                <a href="index.html#hero" class="footer-logo">
+                    <img src="Monogram.png" alt="INKSUM Logo" class="footer-logo-img">
+                    <div class="footer-logo-text-group">
+                        <span class="footer-logo-main">INKSUM</span>
+                        <span class="footer-logo-sub">FROM CONCEPT TO CLICK.</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="footer-center-text">
+                We don't just build websites. We build digital experiences that help your business stand out and grow.
+            </div>
+            
+            <div class="footer-cta-wrapper">
+                <a href="#contact" class="btn btn-secondary footer-cta-btn">
+                    LET'S CREATE SOMETHING GREAT <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 INKSUM. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/geethanjali-nagappan-61b0a9310" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/geethu_gn/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://wa.me/919080686827?text=Hello,%20I'd%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+    <!-- Script files -->
+    <script src="script.js"></script>
+    
+    <!-- Active class reveal elements script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Fade-in reveal elements
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealOnScroll = () => {
+                const triggerBottom = window.innerHeight * 0.85;
+                revealElements.forEach(el => {
+                    const elTop = el.getBoundingClientRect().top;
+                    if (elTop < triggerBottom) {
+                        el.classList.add('active');
+                    }
+                });
+            };
+            
+            window.addEventListener('scroll', revealOnScroll);
+            // Trigger once on load
+            revealOnScroll();
+        });
+    </script>
+</body>
+</html>
